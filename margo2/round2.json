@@ -1,0 +1,5720 @@
+{
+  "chrome": "159.0.8154.108",
+  "before": {
+    "id": "before-399",
+    "short": "39941699"
+  },
+  "after": {
+    "id": "after",
+    "short": "10d66ce75acd925600e0683bb88343ab3a873a72"
+  },
+  "summary": {
+    "sweepCases": 64,
+    "maxOverlapAfter": -8,
+    "maxDocOverflowAfter": 0,
+    "beforeRepro": {
+      "hosts-en@520": {
+        "beforeStar": {
+          "x": 320.77,
+          "y": 194.5,
+          "w": 177.44,
+          "h": 34,
+          "right": 498.2,
+          "bottom": 228.5
+        },
+        "beforeSlot": null,
+        "beforeActions": {
+          "x": 428,
+          "y": 194.5,
+          "w": 72,
+          "h": 34,
+          "right": 500,
+          "bottom": 228.5
+        },
+        "overlapActions": 70.2,
+        "overflowRow": 78.2,
+        "overflowHeader": -9.8,
+        "spanDisplay": "block"
+      },
+      "hosts-ru@720": {
+        "beforeStar": {
+          "x": 455.88,
+          "y": 194.5,
+          "w": 258.8,
+          "h": 34,
+          "right": 714.67,
+          "bottom": 228.5
+        },
+        "beforeSlot": null,
+        "beforeActions": {
+          "x": 553.83,
+          "y": 194.5,
+          "w": 130.17,
+          "h": 34,
+          "right": 684,
+          "bottom": 228.5
+        },
+        "overlapActions": 160.84,
+        "overflowRow": 172.84,
+        "overflowHeader": 14.67,
+        "spanDisplay": "block"
+      },
+      "hosts-uk@720": {
+        "beforeStar": {
+          "x": 463.7,
+          "y": 194.5,
+          "w": 290.34,
+          "h": 34,
+          "right": 754.05,
+          "bottom": 228.5
+        },
+        "beforeSlot": null,
+        "beforeActions": {
+          "x": 559.41,
+          "y": 194.5,
+          "w": 124.59,
+          "h": 34,
+          "right": 684,
+          "bottom": 228.5
+        },
+        "overlapActions": 194.64,
+        "overflowRow": 206.64,
+        "overflowHeader": 54.05,
+        "spanDisplay": "block"
+      }
+    },
+    "afterKeyCases": {
+      "hosts@820": {
+        "slot": {
+          "x": 371.06,
+          "y": 194.5,
+          "w": 268.94,
+          "h": 34,
+          "right": 640,
+          "bottom": 228.5
+        },
+        "star": {
+          "x": 371.06,
+          "y": 194.5,
+          "w": 115.11,
+          "h": 34,
+          "right": 486.17,
+          "bottom": 228.5
+        },
+        "actions": {
+          "x": 652,
+          "y": 194.5,
+          "w": 102,
+          "h": 34,
+          "right": 754,
+          "bottom": 228.5
+        },
+        "overlapActions": -165.83,
+        "gapToActions": 165.83,
+        "spanDisplay": "block",
+        "svgDisplay": "none",
+        "blankHitsStar": false
+      },
+      "hosts@360": {
+        "slot": {
+          "x": 226,
+          "y": 159.5,
+          "w": 34,
+          "h": 34,
+          "right": 260,
+          "bottom": 193.5
+        },
+        "star": {
+          "x": 228,
+          "y": 159.5,
+          "w": 32,
+          "h": 34,
+          "right": 260,
+          "bottom": 193.5
+        },
+        "actions": {
+          "x": 268,
+          "y": 159.5,
+          "w": 72,
+          "h": 34,
+          "right": 340,
+          "bottom": 193.5
+        },
+        "overlapActions": -8,
+        "gapToActions": 8,
+        "spanDisplay": "none",
+        "svgDisplay": "block",
+        "blankHitsStar": false
+      },
+      "hosts-en@520": {
+        "slot": {
+          "x": 320.77,
+          "y": 194.5,
+          "w": 99.23,
+          "h": 34,
+          "right": 420,
+          "bottom": 228.5
+        },
+        "star": {
+          "x": 388,
+          "y": 194.5,
+          "w": 32,
+          "h": 34,
+          "right": 420,
+          "bottom": 228.5
+        },
+        "actions": {
+          "x": 428,
+          "y": 194.5,
+          "w": 72,
+          "h": 34,
+          "right": 500,
+          "bottom": 228.5
+        },
+        "overlapActions": -8,
+        "gapToActions": 8,
+        "spanDisplay": "none",
+        "svgDisplay": "block",
+        "blankHitsStar": false
+      },
+      "hosts-ru@720": {
+        "slot": {
+          "x": 455.88,
+          "y": 194.5,
+          "w": 85.95,
+          "h": 34,
+          "right": 541.83,
+          "bottom": 228.5
+        },
+        "star": {
+          "x": 509.83,
+          "y": 194.5,
+          "w": 32,
+          "h": 34,
+          "right": 541.83,
+          "bottom": 228.5
+        },
+        "actions": {
+          "x": 553.83,
+          "y": 194.5,
+          "w": 130.17,
+          "h": 34,
+          "right": 684,
+          "bottom": 228.5
+        },
+        "overlapActions": -12,
+        "gapToActions": 12,
+        "spanDisplay": "none",
+        "svgDisplay": "block",
+        "blankHitsStar": false
+      },
+      "hosts-uk@720": {
+        "slot": {
+          "x": 463.7,
+          "y": 194.5,
+          "w": 83.7,
+          "h": 34,
+          "right": 547.41,
+          "bottom": 228.5
+        },
+        "star": {
+          "x": 515.41,
+          "y": 194.5,
+          "w": 32,
+          "h": 34,
+          "right": 547.41,
+          "bottom": 228.5
+        },
+        "actions": {
+          "x": 559.41,
+          "y": 194.5,
+          "w": 124.59,
+          "h": 34,
+          "right": 684,
+          "bottom": 228.5
+        },
+        "overlapActions": -12,
+        "gapToActions": 12,
+        "spanDisplay": "none",
+        "svgDisplay": "block",
+        "blankHitsStar": false
+      }
+    }
+  },
+  "beforeData": {
+    "hosts@820": {
+      "viewport": {
+        "w": 820,
+        "h": 780
+      },
+      "docScrollWidth": 820,
+      "docOverflow": 0,
+      "header": {
+        "x": 50,
+        "y": 184.5,
+        "w": 720,
+        "h": 59,
+        "right": 770,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 74,
+        "y": 194.5,
+        "w": 566,
+        "h": 34,
+        "right": 640,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 74,
+        "y": 199.5,
+        "w": 287.06,
+        "h": 24,
+        "right": 361.06,
+        "bottom": 223.5
+      },
+      "slot": null,
+      "star": {
+        "x": 371.06,
+        "y": 194.5,
+        "w": 115.11,
+        "h": 34,
+        "right": 486.17,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 652,
+        "y": 194.5,
+        "w": 102,
+        "h": 34,
+        "right": 754,
+        "bottom": 228.5
+      },
+      "overlapActions": -165.83,
+      "overflowRow": -153.83,
+      "overflowHeader": -283.83,
+      "gapToActions": 165.83,
+      "spanDisplay": "block",
+      "svgDisplay": "none",
+      "starFlexGrow": "0",
+      "starFlexShrink": "0",
+      "starContainer": "normal",
+      "slotContainer": null,
+      "rowContainer": "inline-size",
+      "blankSamples": [],
+      "blankHitsStar": false
+    },
+    "hosts@720": {
+      "viewport": {
+        "w": 720,
+        "h": 780
+      },
+      "docScrollWidth": 720,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 680,
+        "h": 59,
+        "right": 700,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 526,
+        "h": 34,
+        "right": 570,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 287.06,
+        "h": 24,
+        "right": 331.06,
+        "bottom": 223.5
+      },
+      "slot": null,
+      "star": {
+        "x": 341.06,
+        "y": 194.5,
+        "w": 115.11,
+        "h": 34,
+        "right": 456.17,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 582,
+        "y": 194.5,
+        "w": 102,
+        "h": 34,
+        "right": 684,
+        "bottom": 228.5
+      },
+      "overlapActions": -125.83,
+      "overflowRow": -113.83,
+      "overflowHeader": -243.83,
+      "gapToActions": 125.83,
+      "spanDisplay": "block",
+      "svgDisplay": "none",
+      "starFlexGrow": "0",
+      "starFlexShrink": "0",
+      "starContainer": "normal",
+      "slotContainer": null,
+      "rowContainer": "inline-size",
+      "blankSamples": [],
+      "blankHitsStar": false
+    },
+    "hosts@520": {
+      "viewport": {
+        "w": 520,
+        "h": 780
+      },
+      "docScrollWidth": 520,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 496,
+        "h": 55,
+        "right": 508,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 392,
+        "h": 34,
+        "right": 420,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 255.16,
+        "h": 24,
+        "right": 283.16,
+        "bottom": 223.5
+      },
+      "slot": null,
+      "star": {
+        "x": 293.16,
+        "y": 194.5,
+        "w": 115.11,
+        "h": 34,
+        "right": 408.27,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 428,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "overlapActions": -19.73,
+      "overflowRow": -11.73,
+      "overflowHeader": -99.73,
+      "gapToActions": 19.73,
+      "spanDisplay": "block",
+      "svgDisplay": "none",
+      "starFlexGrow": "0",
+      "starFlexShrink": "0",
+      "starContainer": "normal",
+      "slotContainer": null,
+      "rowContainer": "inline-size",
+      "blankSamples": [],
+      "blankHitsStar": false
+    },
+    "hosts@360": {
+      "viewport": {
+        "w": 360,
+        "h": 780
+      },
+      "docScrollWidth": 360,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 144.5,
+        "w": 336,
+        "h": 69,
+        "right": 348,
+        "bottom": 213.5
+      },
+      "row": {
+        "x": 28,
+        "y": 152.5,
+        "w": 232,
+        "h": 48,
+        "right": 260,
+        "bottom": 200.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 152.5,
+        "w": 188,
+        "h": 48,
+        "right": 216,
+        "bottom": 200.5
+      },
+      "slot": null,
+      "star": {
+        "x": 226,
+        "y": 159.5,
+        "w": 32,
+        "h": 34,
+        "right": 258,
+        "bottom": 193.5
+      },
+      "actions": {
+        "x": 268,
+        "y": 159.5,
+        "w": 72,
+        "h": 34,
+        "right": 340,
+        "bottom": 193.5
+      },
+      "overlapActions": -10,
+      "overflowRow": -2,
+      "overflowHeader": -90,
+      "gapToActions": 10,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "0",
+      "starContainer": "normal",
+      "slotContainer": null,
+      "rowContainer": "inline-size",
+      "blankSamples": [],
+      "blankHitsStar": false
+    },
+    "hosts-en@520": {
+      "viewport": {
+        "w": 520,
+        "h": 780
+      },
+      "docScrollWidth": 520,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 496,
+        "h": 55,
+        "right": 508,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 392,
+        "h": 34,
+        "right": 420,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 282.77,
+        "h": 24,
+        "right": 310.77,
+        "bottom": 223.5
+      },
+      "slot": null,
+      "star": {
+        "x": 320.77,
+        "y": 194.5,
+        "w": 177.44,
+        "h": 34,
+        "right": 498.2,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 428,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "overlapActions": 70.2,
+      "overflowRow": 78.2,
+      "overflowHeader": -9.8,
+      "gapToActions": -70.2,
+      "spanDisplay": "block",
+      "svgDisplay": "none",
+      "starFlexGrow": "0",
+      "starFlexShrink": "0",
+      "starContainer": "normal",
+      "slotContainer": null,
+      "rowContainer": "inline-size",
+      "blankSamples": [],
+      "blankHitsStar": false
+    },
+    "hosts-ru@720": {
+      "viewport": {
+        "w": 720,
+        "h": 780
+      },
+      "docScrollWidth": 720,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 680,
+        "h": 59,
+        "right": 700,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 497.83,
+        "h": 34,
+        "right": 541.83,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 401.88,
+        "h": 24,
+        "right": 445.88,
+        "bottom": 223.5
+      },
+      "slot": null,
+      "star": {
+        "x": 455.88,
+        "y": 194.5,
+        "w": 258.8,
+        "h": 34,
+        "right": 714.67,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 553.83,
+        "y": 194.5,
+        "w": 130.17,
+        "h": 34,
+        "right": 684,
+        "bottom": 228.5
+      },
+      "overlapActions": 160.84,
+      "overflowRow": 172.84,
+      "overflowHeader": 14.67,
+      "gapToActions": -160.84,
+      "spanDisplay": "block",
+      "svgDisplay": "none",
+      "starFlexGrow": "0",
+      "starFlexShrink": "0",
+      "starContainer": "normal",
+      "slotContainer": null,
+      "rowContainer": "inline-size",
+      "blankSamples": [],
+      "blankHitsStar": false
+    },
+    "hosts-uk@720": {
+      "viewport": {
+        "w": 720,
+        "h": 780
+      },
+      "docScrollWidth": 720,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 680,
+        "h": 59,
+        "right": 700,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 503.41,
+        "h": 34,
+        "right": 547.41,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 409.7,
+        "h": 24,
+        "right": 453.7,
+        "bottom": 223.5
+      },
+      "slot": null,
+      "star": {
+        "x": 463.7,
+        "y": 194.5,
+        "w": 290.34,
+        "h": 34,
+        "right": 754.05,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 559.41,
+        "y": 194.5,
+        "w": 124.59,
+        "h": 34,
+        "right": 684,
+        "bottom": 228.5
+      },
+      "overlapActions": 194.64,
+      "overflowRow": 206.64,
+      "overflowHeader": 54.05,
+      "gapToActions": -194.64,
+      "spanDisplay": "block",
+      "svgDisplay": "none",
+      "starFlexGrow": "0",
+      "starFlexShrink": "0",
+      "starContainer": "normal",
+      "slotContainer": null,
+      "rowContainer": "inline-size",
+      "blankSamples": [],
+      "blankHitsStar": false
+    }
+  },
+  "afterData": {
+    "hosts@820": {
+      "viewport": {
+        "w": 820,
+        "h": 780
+      },
+      "docScrollWidth": 820,
+      "docOverflow": 0,
+      "header": {
+        "x": 50,
+        "y": 184.5,
+        "w": 720,
+        "h": 59,
+        "right": 770,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 74,
+        "y": 194.5,
+        "w": 566,
+        "h": 34,
+        "right": 640,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 74,
+        "y": 199.5,
+        "w": 287.06,
+        "h": 24,
+        "right": 361.06,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 371.06,
+        "y": 194.5,
+        "w": 268.94,
+        "h": 34,
+        "right": 640,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 371.06,
+        "y": 194.5,
+        "w": 115.11,
+        "h": 34,
+        "right": 486.17,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 652,
+        "y": 194.5,
+        "w": 102,
+        "h": 34,
+        "right": 754,
+        "bottom": 228.5
+      },
+      "overlapActions": -165.83,
+      "overflowRow": -153.83,
+      "overflowHeader": -283.83,
+      "gapToActions": 165.83,
+      "spanDisplay": "block",
+      "svgDisplay": "none",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 528.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@768": {
+      "viewport": {
+        "w": 768,
+        "h": 780
+      },
+      "docScrollWidth": 768,
+      "docOverflow": 0,
+      "header": {
+        "x": 24,
+        "y": 184.5,
+        "w": 720,
+        "h": 59,
+        "right": 744,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 48,
+        "y": 194.5,
+        "w": 566,
+        "h": 34,
+        "right": 614,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 48,
+        "y": 199.5,
+        "w": 287.06,
+        "h": 24,
+        "right": 335.06,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 345.06,
+        "y": 194.5,
+        "w": 268.94,
+        "h": 34,
+        "right": 614,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 345.06,
+        "y": 194.5,
+        "w": 115.11,
+        "h": 34,
+        "right": 460.17,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 626,
+        "y": 194.5,
+        "w": 102,
+        "h": 34,
+        "right": 728,
+        "bottom": 228.5
+      },
+      "overlapActions": -165.83,
+      "overflowRow": -153.83,
+      "overflowHeader": -283.83,
+      "gapToActions": 165.83,
+      "spanDisplay": "block",
+      "svgDisplay": "none",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 502.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@720": {
+      "viewport": {
+        "w": 720,
+        "h": 780
+      },
+      "docScrollWidth": 720,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 680,
+        "h": 59,
+        "right": 700,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 526,
+        "h": 34,
+        "right": 570,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 287.06,
+        "h": 24,
+        "right": 331.06,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 341.06,
+        "y": 194.5,
+        "w": 228.94,
+        "h": 34,
+        "right": 570,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 538,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 570,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 582,
+        "y": 194.5,
+        "w": 102,
+        "h": 34,
+        "right": 684,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -130,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 343.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 439.5,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@680": {
+      "viewport": {
+        "w": 680,
+        "h": 780
+      },
+      "docScrollWidth": 680,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 640,
+        "h": 59,
+        "right": 660,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 486,
+        "h": 34,
+        "right": 530,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 287.06,
+        "h": 24,
+        "right": 331.06,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 341.06,
+        "y": 194.5,
+        "w": 188.94,
+        "h": 34,
+        "right": 530,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 498,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 530,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 542,
+        "y": 194.5,
+        "w": 102,
+        "h": 34,
+        "right": 644,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -130,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 343.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 419.5,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@640": {
+      "viewport": {
+        "w": 640,
+        "h": 780
+      },
+      "docScrollWidth": 640,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 600,
+        "h": 59,
+        "right": 620,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 446,
+        "h": 34,
+        "right": 490,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 287.06,
+        "h": 24,
+        "right": 331.06,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 341.06,
+        "y": 194.5,
+        "w": 148.94,
+        "h": 34,
+        "right": 490,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 458,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 490,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 502,
+        "y": 194.5,
+        "w": 102,
+        "h": 34,
+        "right": 604,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -130,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 343.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 399.5,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@600": {
+      "viewport": {
+        "w": 600,
+        "h": 780
+      },
+      "docScrollWidth": 600,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 576,
+        "h": 55,
+        "right": 588,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 472,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 255.16,
+        "h": 24,
+        "right": 283.16,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 293.16,
+        "y": 194.5,
+        "w": 206.84,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 468,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 508,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 580,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 295.2,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 380.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@560": {
+      "viewport": {
+        "w": 560,
+        "h": 780
+      },
+      "docScrollWidth": 560,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 536,
+        "h": 55,
+        "right": 548,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 432,
+        "h": 34,
+        "right": 460,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 255.16,
+        "h": 24,
+        "right": 283.16,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 293.16,
+        "y": 194.5,
+        "w": 166.84,
+        "h": 34,
+        "right": 460,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 428,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 460,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 468,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 540,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 295.2,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 360.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@520": {
+      "viewport": {
+        "w": 520,
+        "h": 780
+      },
+      "docScrollWidth": 520,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 496,
+        "h": 55,
+        "right": 508,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 392,
+        "h": 34,
+        "right": 420,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 255.16,
+        "h": 24,
+        "right": 283.16,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 293.16,
+        "y": 194.5,
+        "w": 126.84,
+        "h": 34,
+        "right": 420,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 388,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 420,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 428,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 295.2,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 340.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@480": {
+      "viewport": {
+        "w": 480,
+        "h": 780
+      },
+      "docScrollWidth": 480,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 456,
+        "h": 55,
+        "right": 468,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 352,
+        "h": 34,
+        "right": 380,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 255.16,
+        "h": 24,
+        "right": 283.16,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 293.16,
+        "y": 194.5,
+        "w": 86.84,
+        "h": 34,
+        "right": 380,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 348,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 380,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 388,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 460,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 295.2,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 320.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@440": {
+      "viewport": {
+        "w": 440,
+        "h": 780
+      },
+      "docScrollWidth": 440,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 416,
+        "h": 55,
+        "right": 428,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 312,
+        "h": 34,
+        "right": 340,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 255.16,
+        "h": 24,
+        "right": 283.16,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 293.16,
+        "y": 194.5,
+        "w": 46.84,
+        "h": 34,
+        "right": 340,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 308,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 340,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 348,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 420,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 295.2,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 300.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@420": {
+      "viewport": {
+        "w": 420,
+        "h": 780
+      },
+      "docScrollWidth": 420,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 179.5,
+        "w": 396,
+        "h": 69,
+        "right": 408,
+        "bottom": 248.5
+      },
+      "row": {
+        "x": 28,
+        "y": 187.5,
+        "w": 292,
+        "h": 48,
+        "right": 320,
+        "bottom": 235.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 187.5,
+        "w": 248,
+        "h": 48,
+        "right": 276,
+        "bottom": 235.5
+      },
+      "slot": {
+        "x": 286,
+        "y": 194.5,
+        "w": 34,
+        "h": 34,
+        "right": 320,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 288,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 320,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 328,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 400,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 287,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@400": {
+      "viewport": {
+        "w": 400,
+        "h": 780
+      },
+      "docScrollWidth": 400,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 179.5,
+        "w": 376,
+        "h": 69,
+        "right": 388,
+        "bottom": 248.5
+      },
+      "row": {
+        "x": 28,
+        "y": 187.5,
+        "w": 272,
+        "h": 48,
+        "right": 300,
+        "bottom": 235.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 187.5,
+        "w": 228,
+        "h": 48,
+        "right": 256,
+        "bottom": 235.5
+      },
+      "slot": {
+        "x": 266,
+        "y": 194.5,
+        "w": 34,
+        "h": 34,
+        "right": 300,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 268,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 300,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 308,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 380,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 267,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@380": {
+      "viewport": {
+        "w": 380,
+        "h": 780
+      },
+      "docScrollWidth": 380,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 356,
+        "h": 69,
+        "right": 368,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 252,
+        "h": 48,
+        "right": 280,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 208,
+        "h": 48,
+        "right": 236,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 246,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 280,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 248,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 280,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 288,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 360,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 247,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@360": {
+      "viewport": {
+        "w": 360,
+        "h": 780
+      },
+      "docScrollWidth": 360,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 144.5,
+        "w": 336,
+        "h": 69,
+        "right": 348,
+        "bottom": 213.5
+      },
+      "row": {
+        "x": 28,
+        "y": 152.5,
+        "w": 232,
+        "h": 48,
+        "right": 260,
+        "bottom": 200.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 152.5,
+        "w": 188,
+        "h": 48,
+        "right": 216,
+        "bottom": 200.5
+      },
+      "slot": {
+        "x": 226,
+        "y": 159.5,
+        "w": 34,
+        "h": 34,
+        "right": 260,
+        "bottom": 193.5
+      },
+      "star": {
+        "x": 228,
+        "y": 159.5,
+        "w": 32,
+        "h": 34,
+        "right": 260,
+        "bottom": 193.5
+      },
+      "actions": {
+        "x": 268,
+        "y": 159.5,
+        "w": 72,
+        "h": 34,
+        "right": 340,
+        "bottom": 193.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 227,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@340": {
+      "viewport": {
+        "w": 340,
+        "h": 780
+      },
+      "docScrollWidth": 340,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 135.5,
+        "w": 316,
+        "h": 69,
+        "right": 328,
+        "bottom": 204.5
+      },
+      "row": {
+        "x": 28,
+        "y": 143.5,
+        "w": 212,
+        "h": 48,
+        "right": 240,
+        "bottom": 191.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 143.5,
+        "w": 168,
+        "h": 48,
+        "right": 196,
+        "bottom": 191.5
+      },
+      "slot": {
+        "x": 206,
+        "y": 150.5,
+        "w": 34,
+        "h": 34,
+        "right": 240,
+        "bottom": 184.5
+      },
+      "star": {
+        "x": 208,
+        "y": 150.5,
+        "w": 32,
+        "h": 34,
+        "right": 240,
+        "bottom": 184.5
+      },
+      "actions": {
+        "x": 248,
+        "y": 150.5,
+        "w": 72,
+        "h": 34,
+        "right": 320,
+        "bottom": 184.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 207,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts@320": {
+      "viewport": {
+        "w": 320,
+        "h": 780
+      },
+      "docScrollWidth": 320,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 123.5,
+        "w": 296,
+        "h": 93,
+        "right": 308,
+        "bottom": 216.5
+      },
+      "row": {
+        "x": 28,
+        "y": 131.5,
+        "w": 192,
+        "h": 72,
+        "right": 220,
+        "bottom": 203.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 131.5,
+        "w": 148,
+        "h": 72,
+        "right": 176,
+        "bottom": 203.5
+      },
+      "slot": {
+        "x": 186,
+        "y": 150.5,
+        "w": 34,
+        "h": 34,
+        "right": 220,
+        "bottom": 184.5
+      },
+      "star": {
+        "x": 188,
+        "y": 150.5,
+        "w": 32,
+        "h": 34,
+        "right": 220,
+        "bottom": 184.5
+      },
+      "actions": {
+        "x": 228,
+        "y": 150.5,
+        "w": 72,
+        "h": 34,
+        "right": 300,
+        "bottom": 184.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 187,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@820": {
+      "viewport": {
+        "w": 820,
+        "h": 780
+      },
+      "docScrollWidth": 820,
+      "docOverflow": 0,
+      "header": {
+        "x": 50,
+        "y": 184.5,
+        "w": 720,
+        "h": 59,
+        "right": 770,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 74,
+        "y": 194.5,
+        "w": 551.56,
+        "h": 34,
+        "right": 625.56,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 74,
+        "y": 199.5,
+        "w": 318.13,
+        "h": 24,
+        "right": 392.13,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 402.13,
+        "y": 194.5,
+        "w": 223.44,
+        "h": 34,
+        "right": 625.56,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 593.56,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 625.56,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 637.56,
+        "y": 194.5,
+        "w": 116.44,
+        "h": 34,
+        "right": 754,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -144.44,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 404.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 497.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@768": {
+      "viewport": {
+        "w": 768,
+        "h": 780
+      },
+      "docScrollWidth": 768,
+      "docOverflow": 0,
+      "header": {
+        "x": 24,
+        "y": 184.5,
+        "w": 720,
+        "h": 59,
+        "right": 744,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 48,
+        "y": 194.5,
+        "w": 551.56,
+        "h": 34,
+        "right": 599.56,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 48,
+        "y": 199.5,
+        "w": 318.13,
+        "h": 24,
+        "right": 366.13,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 376.13,
+        "y": 194.5,
+        "w": 223.44,
+        "h": 34,
+        "right": 599.56,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 567.56,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 599.56,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 611.56,
+        "y": 194.5,
+        "w": 116.44,
+        "h": 34,
+        "right": 728,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -144.44,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 378.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 471.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@720": {
+      "viewport": {
+        "w": 720,
+        "h": 780
+      },
+      "docScrollWidth": 720,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 680,
+        "h": 59,
+        "right": 700,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 511.56,
+        "h": 34,
+        "right": 555.56,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 318.13,
+        "h": 24,
+        "right": 362.13,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 372.13,
+        "y": 194.5,
+        "w": 183.44,
+        "h": 34,
+        "right": 555.56,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 523.56,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 555.56,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 567.56,
+        "y": 194.5,
+        "w": 116.44,
+        "h": 34,
+        "right": 684,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -144.44,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 374.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 447.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@680": {
+      "viewport": {
+        "w": 680,
+        "h": 780
+      },
+      "docScrollWidth": 680,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 640,
+        "h": 59,
+        "right": 660,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 471.56,
+        "h": 34,
+        "right": 515.56,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 318.13,
+        "h": 24,
+        "right": 362.13,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 372.13,
+        "y": 194.5,
+        "w": 143.44,
+        "h": 34,
+        "right": 515.56,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 483.56,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 515.56,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 527.56,
+        "y": 194.5,
+        "w": 116.44,
+        "h": 34,
+        "right": 644,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -144.44,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 374.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 427.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@640": {
+      "viewport": {
+        "w": 640,
+        "h": 780
+      },
+      "docScrollWidth": 640,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 600,
+        "h": 59,
+        "right": 620,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 431.56,
+        "h": 34,
+        "right": 475.56,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 318.13,
+        "h": 24,
+        "right": 362.13,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 372.13,
+        "y": 194.5,
+        "w": 103.44,
+        "h": 34,
+        "right": 475.56,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 443.56,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 475.56,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 487.56,
+        "y": 194.5,
+        "w": 116.44,
+        "h": 34,
+        "right": 604,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -144.44,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 374.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 407.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@600": {
+      "viewport": {
+        "w": 600,
+        "h": 780
+      },
+      "docScrollWidth": 600,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 576,
+        "h": 55,
+        "right": 588,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 472,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 282.77,
+        "h": 24,
+        "right": 310.77,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 320.77,
+        "y": 194.5,
+        "w": 179.23,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 468,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 508,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 580,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 322.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 394.4,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@560": {
+      "viewport": {
+        "w": 560,
+        "h": 780
+      },
+      "docScrollWidth": 560,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 536,
+        "h": 55,
+        "right": 548,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 432,
+        "h": 34,
+        "right": 460,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 282.77,
+        "h": 24,
+        "right": 310.77,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 320.77,
+        "y": 194.5,
+        "w": 139.23,
+        "h": 34,
+        "right": 460,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 428,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 460,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 468,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 540,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 322.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 374.4,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@520": {
+      "viewport": {
+        "w": 520,
+        "h": 780
+      },
+      "docScrollWidth": 520,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 496,
+        "h": 55,
+        "right": 508,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 392,
+        "h": 34,
+        "right": 420,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 282.77,
+        "h": 24,
+        "right": 310.77,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 320.77,
+        "y": 194.5,
+        "w": 99.23,
+        "h": 34,
+        "right": 420,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 388,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 420,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 428,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 322.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 354.4,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@480": {
+      "viewport": {
+        "w": 480,
+        "h": 780
+      },
+      "docScrollWidth": 480,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 456,
+        "h": 55,
+        "right": 468,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 352,
+        "h": 34,
+        "right": 380,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 282.77,
+        "h": 24,
+        "right": 310.77,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 320.77,
+        "y": 194.5,
+        "w": 59.23,
+        "h": 34,
+        "right": 380,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 348,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 380,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 388,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 460,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 322.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 334.4,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@440": {
+      "viewport": {
+        "w": 440,
+        "h": 780
+      },
+      "docScrollWidth": 440,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 416,
+        "h": 69,
+        "right": 428,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 312,
+        "h": 48,
+        "right": 340,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 268,
+        "h": 48,
+        "right": 296,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 306,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 340,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 308,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 340,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 348,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 420,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 307,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@420": {
+      "viewport": {
+        "w": 420,
+        "h": 780
+      },
+      "docScrollWidth": 420,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 396,
+        "h": 69,
+        "right": 408,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 292,
+        "h": 48,
+        "right": 320,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 248,
+        "h": 48,
+        "right": 276,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 286,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 320,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 288,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 320,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 328,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 400,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 287,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@400": {
+      "viewport": {
+        "w": 400,
+        "h": 780
+      },
+      "docScrollWidth": 400,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 376,
+        "h": 69,
+        "right": 388,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 272,
+        "h": 48,
+        "right": 300,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 228,
+        "h": 48,
+        "right": 256,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 266,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 300,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 268,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 300,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 308,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 380,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 267,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@380": {
+      "viewport": {
+        "w": 380,
+        "h": 780
+      },
+      "docScrollWidth": 380,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 356,
+        "h": 69,
+        "right": 368,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 252,
+        "h": 48,
+        "right": 280,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 208,
+        "h": 48,
+        "right": 236,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 246,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 280,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 248,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 280,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 288,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 360,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 247,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@360": {
+      "viewport": {
+        "w": 360,
+        "h": 780
+      },
+      "docScrollWidth": 360,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 336,
+        "h": 69,
+        "right": 348,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 232,
+        "h": 48,
+        "right": 260,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 188,
+        "h": 48,
+        "right": 216,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 226,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 260,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 228,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 260,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 268,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 340,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 227,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@340": {
+      "viewport": {
+        "w": 340,
+        "h": 780
+      },
+      "docScrollWidth": 340,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 135.5,
+        "w": 316,
+        "h": 69,
+        "right": 328,
+        "bottom": 204.5
+      },
+      "row": {
+        "x": 28,
+        "y": 143.5,
+        "w": 212,
+        "h": 48,
+        "right": 240,
+        "bottom": 191.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 143.5,
+        "w": 168,
+        "h": 48,
+        "right": 196,
+        "bottom": 191.5
+      },
+      "slot": {
+        "x": 206,
+        "y": 150.5,
+        "w": 34,
+        "h": 34,
+        "right": 240,
+        "bottom": 184.5
+      },
+      "star": {
+        "x": 208,
+        "y": 150.5,
+        "w": 32,
+        "h": 34,
+        "right": 240,
+        "bottom": 184.5
+      },
+      "actions": {
+        "x": 248,
+        "y": 150.5,
+        "w": 72,
+        "h": 34,
+        "right": 320,
+        "bottom": 184.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 207,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-en@320": {
+      "viewport": {
+        "w": 320,
+        "h": 780
+      },
+      "docScrollWidth": 320,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 100.5,
+        "w": 296,
+        "h": 69,
+        "right": 308,
+        "bottom": 169.5
+      },
+      "row": {
+        "x": 28,
+        "y": 108.5,
+        "w": 192,
+        "h": 48,
+        "right": 220,
+        "bottom": 156.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 108.5,
+        "w": 148,
+        "h": 48,
+        "right": 176,
+        "bottom": 156.5
+      },
+      "slot": {
+        "x": 186,
+        "y": 115.5,
+        "w": 34,
+        "h": 34,
+        "right": 220,
+        "bottom": 149.5
+      },
+      "star": {
+        "x": 188,
+        "y": 115.5,
+        "w": 32,
+        "h": 34,
+        "right": 220,
+        "bottom": 149.5
+      },
+      "actions": {
+        "x": 228,
+        "y": 115.5,
+        "w": 72,
+        "h": 34,
+        "right": 300,
+        "bottom": 149.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 187,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@820": {
+      "viewport": {
+        "w": 820,
+        "h": 780
+      },
+      "docScrollWidth": 820,
+      "docOverflow": 0,
+      "header": {
+        "x": 50,
+        "y": 184.5,
+        "w": 720,
+        "h": 59,
+        "right": 770,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 74,
+        "y": 194.5,
+        "w": 537.83,
+        "h": 34,
+        "right": 611.83,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 74,
+        "y": 199.5,
+        "w": 401.88,
+        "h": 24,
+        "right": 475.88,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 485.88,
+        "y": 194.5,
+        "w": 125.95,
+        "h": 34,
+        "right": 611.83,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 579.83,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 611.83,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 623.83,
+        "y": 194.5,
+        "w": 130.17,
+        "h": 34,
+        "right": 754,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -158.17,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 487.9,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 532.9,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@768": {
+      "viewport": {
+        "w": 768,
+        "h": 780
+      },
+      "docScrollWidth": 768,
+      "docOverflow": 0,
+      "header": {
+        "x": 24,
+        "y": 184.5,
+        "w": 720,
+        "h": 59,
+        "right": 744,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 48,
+        "y": 194.5,
+        "w": 537.83,
+        "h": 34,
+        "right": 585.83,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 48,
+        "y": 199.5,
+        "w": 401.88,
+        "h": 24,
+        "right": 449.88,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 459.88,
+        "y": 194.5,
+        "w": 125.95,
+        "h": 34,
+        "right": 585.83,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 553.83,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 585.83,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 597.83,
+        "y": 194.5,
+        "w": 130.17,
+        "h": 34,
+        "right": 728,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -158.17,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 461.9,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 506.9,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@720": {
+      "viewport": {
+        "w": 720,
+        "h": 780
+      },
+      "docScrollWidth": 720,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 680,
+        "h": 59,
+        "right": 700,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 497.83,
+        "h": 34,
+        "right": 541.83,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 401.88,
+        "h": 24,
+        "right": 445.88,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 455.88,
+        "y": 194.5,
+        "w": 85.95,
+        "h": 34,
+        "right": 541.83,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 509.83,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 541.83,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 553.83,
+        "y": 194.5,
+        "w": 130.17,
+        "h": 34,
+        "right": 684,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -158.17,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 457.9,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 482.9,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@680": {
+      "viewport": {
+        "w": 680,
+        "h": 780
+      },
+      "docScrollWidth": 680,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 640,
+        "h": 59,
+        "right": 660,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 457.83,
+        "h": 34,
+        "right": 501.83,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 401.88,
+        "h": 24,
+        "right": 445.88,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 455.88,
+        "y": 194.5,
+        "w": 45.95,
+        "h": 34,
+        "right": 501.83,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 469.83,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 501.83,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 513.83,
+        "y": 194.5,
+        "w": 130.17,
+        "h": 34,
+        "right": 644,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -158.17,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 457.9,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 462.9,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@640": {
+      "viewport": {
+        "w": 640,
+        "h": 780
+      },
+      "docScrollWidth": 640,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 160.5,
+        "w": 600,
+        "h": 73,
+        "right": 620,
+        "bottom": 233.5
+      },
+      "row": {
+        "x": 44,
+        "y": 170.5,
+        "w": 417.83,
+        "h": 48,
+        "right": 461.83,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 170.5,
+        "w": 373.83,
+        "h": 48,
+        "right": 417.83,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 427.83,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 461.83,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 429.83,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 461.83,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 473.83,
+        "y": 177.5,
+        "w": 130.17,
+        "h": 34,
+        "right": 604,
+        "bottom": 211.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -158.17,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 428.8,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@600": {
+      "viewport": {
+        "w": 600,
+        "h": 780
+      },
+      "docScrollWidth": 600,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 169.5,
+        "w": 576,
+        "h": 55,
+        "right": 588,
+        "bottom": 224.5
+      },
+      "row": {
+        "x": 28,
+        "y": 177.5,
+        "w": 472,
+        "h": 34,
+        "right": 500,
+        "bottom": 211.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 182.5,
+        "w": 357.22,
+        "h": 24,
+        "right": 385.22,
+        "bottom": 206.5
+      },
+      "slot": {
+        "x": 395.22,
+        "y": 177.5,
+        "w": 104.78,
+        "h": 34,
+        "right": 500,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 468,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 500,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 508,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 580,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 397.2,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 431.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@560": {
+      "viewport": {
+        "w": 560,
+        "h": 780
+      },
+      "docScrollWidth": 560,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 169.5,
+        "w": 536,
+        "h": 55,
+        "right": 548,
+        "bottom": 224.5
+      },
+      "row": {
+        "x": 28,
+        "y": 177.5,
+        "w": 432,
+        "h": 34,
+        "right": 460,
+        "bottom": 211.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 182.5,
+        "w": 357.22,
+        "h": 24,
+        "right": 385.22,
+        "bottom": 206.5
+      },
+      "slot": {
+        "x": 395.22,
+        "y": 177.5,
+        "w": 64.78,
+        "h": 34,
+        "right": 460,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 428,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 460,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 468,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 540,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 397.2,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 411.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@520": {
+      "viewport": {
+        "w": 520,
+        "h": 780
+      },
+      "docScrollWidth": 520,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 496,
+        "h": 69,
+        "right": 508,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 392,
+        "h": 48,
+        "right": 420,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 348,
+        "h": 48,
+        "right": 376,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 386,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 420,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 388,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 420,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 428,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 500,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 387,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@480": {
+      "viewport": {
+        "w": 480,
+        "h": 780
+      },
+      "docScrollWidth": 480,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 456,
+        "h": 69,
+        "right": 468,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 352,
+        "h": 48,
+        "right": 380,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 308,
+        "h": 48,
+        "right": 336,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 346,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 380,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 348,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 380,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 388,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 460,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 347,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@440": {
+      "viewport": {
+        "w": 440,
+        "h": 780
+      },
+      "docScrollWidth": 440,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 416,
+        "h": 69,
+        "right": 428,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 312,
+        "h": 48,
+        "right": 340,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 268,
+        "h": 48,
+        "right": 296,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 306,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 340,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 308,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 340,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 348,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 420,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 307,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@420": {
+      "viewport": {
+        "w": 420,
+        "h": 780
+      },
+      "docScrollWidth": 420,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 145.5,
+        "w": 396,
+        "h": 69,
+        "right": 408,
+        "bottom": 214.5
+      },
+      "row": {
+        "x": 28,
+        "y": 153.5,
+        "w": 292,
+        "h": 48,
+        "right": 320,
+        "bottom": 201.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 153.5,
+        "w": 248,
+        "h": 48,
+        "right": 276,
+        "bottom": 201.5
+      },
+      "slot": {
+        "x": 286,
+        "y": 160.5,
+        "w": 34,
+        "h": 34,
+        "right": 320,
+        "bottom": 194.5
+      },
+      "star": {
+        "x": 288,
+        "y": 160.5,
+        "w": 32,
+        "h": 34,
+        "right": 320,
+        "bottom": 194.5
+      },
+      "actions": {
+        "x": 328,
+        "y": 160.5,
+        "w": 72,
+        "h": 34,
+        "right": 400,
+        "bottom": 194.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 287,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@400": {
+      "viewport": {
+        "w": 400,
+        "h": 780
+      },
+      "docScrollWidth": 400,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 145.5,
+        "w": 376,
+        "h": 69,
+        "right": 388,
+        "bottom": 214.5
+      },
+      "row": {
+        "x": 28,
+        "y": 153.5,
+        "w": 272,
+        "h": 48,
+        "right": 300,
+        "bottom": 201.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 153.5,
+        "w": 228,
+        "h": 48,
+        "right": 256,
+        "bottom": 201.5
+      },
+      "slot": {
+        "x": 266,
+        "y": 160.5,
+        "w": 34,
+        "h": 34,
+        "right": 300,
+        "bottom": 194.5
+      },
+      "star": {
+        "x": 268,
+        "y": 160.5,
+        "w": 32,
+        "h": 34,
+        "right": 300,
+        "bottom": 194.5
+      },
+      "actions": {
+        "x": 308,
+        "y": 160.5,
+        "w": 72,
+        "h": 34,
+        "right": 380,
+        "bottom": 194.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 267,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@380": {
+      "viewport": {
+        "w": 380,
+        "h": 780
+      },
+      "docScrollWidth": 380,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 145.5,
+        "w": 356,
+        "h": 69,
+        "right": 368,
+        "bottom": 214.5
+      },
+      "row": {
+        "x": 28,
+        "y": 153.5,
+        "w": 252,
+        "h": 48,
+        "right": 280,
+        "bottom": 201.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 153.5,
+        "w": 208,
+        "h": 48,
+        "right": 236,
+        "bottom": 201.5
+      },
+      "slot": {
+        "x": 246,
+        "y": 160.5,
+        "w": 34,
+        "h": 34,
+        "right": 280,
+        "bottom": 194.5
+      },
+      "star": {
+        "x": 248,
+        "y": 160.5,
+        "w": 32,
+        "h": 34,
+        "right": 280,
+        "bottom": 194.5
+      },
+      "actions": {
+        "x": 288,
+        "y": 160.5,
+        "w": 72,
+        "h": 34,
+        "right": 360,
+        "bottom": 194.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 247,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@360": {
+      "viewport": {
+        "w": 360,
+        "h": 780
+      },
+      "docScrollWidth": 360,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 105.5,
+        "w": 336,
+        "h": 93,
+        "right": 348,
+        "bottom": 198.5
+      },
+      "row": {
+        "x": 28,
+        "y": 113.5,
+        "w": 232,
+        "h": 72,
+        "right": 260,
+        "bottom": 185.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 113.5,
+        "w": 188,
+        "h": 72,
+        "right": 216,
+        "bottom": 185.5
+      },
+      "slot": {
+        "x": 226,
+        "y": 132.5,
+        "w": 34,
+        "h": 34,
+        "right": 260,
+        "bottom": 166.5
+      },
+      "star": {
+        "x": 228,
+        "y": 132.5,
+        "w": 32,
+        "h": 34,
+        "right": 260,
+        "bottom": 166.5
+      },
+      "actions": {
+        "x": 268,
+        "y": 132.5,
+        "w": 72,
+        "h": 34,
+        "right": 340,
+        "bottom": 166.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 227,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@340": {
+      "viewport": {
+        "w": 340,
+        "h": 780
+      },
+      "docScrollWidth": 340,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 78.5,
+        "w": 316,
+        "h": 93,
+        "right": 328,
+        "bottom": 171.5
+      },
+      "row": {
+        "x": 28,
+        "y": 86.5,
+        "w": 212,
+        "h": 72,
+        "right": 240,
+        "bottom": 158.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 86.5,
+        "w": 168,
+        "h": 72,
+        "right": 196,
+        "bottom": 158.5
+      },
+      "slot": {
+        "x": 206,
+        "y": 105.5,
+        "w": 34,
+        "h": 34,
+        "right": 240,
+        "bottom": 139.5
+      },
+      "star": {
+        "x": 208,
+        "y": 105.5,
+        "w": 32,
+        "h": 34,
+        "right": 240,
+        "bottom": 139.5
+      },
+      "actions": {
+        "x": 248,
+        "y": 105.5,
+        "w": 72,
+        "h": 34,
+        "right": 320,
+        "bottom": 139.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 207,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-ru@320": {
+      "viewport": {
+        "w": 320,
+        "h": 780
+      },
+      "docScrollWidth": 320,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 78.5,
+        "w": 296,
+        "h": 93,
+        "right": 308,
+        "bottom": 171.5
+      },
+      "row": {
+        "x": 28,
+        "y": 86.5,
+        "w": 192,
+        "h": 72,
+        "right": 220,
+        "bottom": 158.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 86.5,
+        "w": 148,
+        "h": 72,
+        "right": 176,
+        "bottom": 158.5
+      },
+      "slot": {
+        "x": 186,
+        "y": 105.5,
+        "w": 34,
+        "h": 34,
+        "right": 220,
+        "bottom": 139.5
+      },
+      "star": {
+        "x": 188,
+        "y": 105.5,
+        "w": 32,
+        "h": 34,
+        "right": 220,
+        "bottom": 139.5
+      },
+      "actions": {
+        "x": 228,
+        "y": 105.5,
+        "w": 72,
+        "h": 34,
+        "right": 300,
+        "bottom": 139.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 187,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@820": {
+      "viewport": {
+        "w": 820,
+        "h": 780
+      },
+      "docScrollWidth": 820,
+      "docOverflow": 0,
+      "header": {
+        "x": 50,
+        "y": 184.5,
+        "w": 720,
+        "h": 59,
+        "right": 770,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 74,
+        "y": 194.5,
+        "w": 543.41,
+        "h": 34,
+        "right": 617.41,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 74,
+        "y": 199.5,
+        "w": 409.7,
+        "h": 24,
+        "right": 483.7,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 493.7,
+        "y": 194.5,
+        "w": 123.7,
+        "h": 34,
+        "right": 617.41,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 585.41,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 617.41,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 629.41,
+        "y": 194.5,
+        "w": 124.59,
+        "h": 34,
+        "right": 754,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -152.59,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 495.7,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 539.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@768": {
+      "viewport": {
+        "w": 768,
+        "h": 780
+      },
+      "docScrollWidth": 768,
+      "docOverflow": 0,
+      "header": {
+        "x": 24,
+        "y": 184.5,
+        "w": 720,
+        "h": 59,
+        "right": 744,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 48,
+        "y": 194.5,
+        "w": 543.41,
+        "h": 34,
+        "right": 591.41,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 48,
+        "y": 199.5,
+        "w": 409.7,
+        "h": 24,
+        "right": 457.7,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 467.7,
+        "y": 194.5,
+        "w": 123.7,
+        "h": 34,
+        "right": 591.41,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 559.41,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 591.41,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 603.41,
+        "y": 194.5,
+        "w": 124.59,
+        "h": 34,
+        "right": 728,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -152.59,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 469.7,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 513.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@720": {
+      "viewport": {
+        "w": 720,
+        "h": 780
+      },
+      "docScrollWidth": 720,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 680,
+        "h": 59,
+        "right": 700,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 503.41,
+        "h": 34,
+        "right": 547.41,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 409.7,
+        "h": 24,
+        "right": 453.7,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 463.7,
+        "y": 194.5,
+        "w": 83.7,
+        "h": 34,
+        "right": 547.41,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 515.41,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 547.41,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 559.41,
+        "y": 194.5,
+        "w": 124.59,
+        "h": 34,
+        "right": 684,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -152.59,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 465.7,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 489.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@680": {
+      "viewport": {
+        "w": 680,
+        "h": 780
+      },
+      "docScrollWidth": 680,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 184.5,
+        "w": 640,
+        "h": 59,
+        "right": 660,
+        "bottom": 243.5
+      },
+      "row": {
+        "x": 44,
+        "y": 194.5,
+        "w": 463.41,
+        "h": 34,
+        "right": 507.41,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 199.5,
+        "w": 409.7,
+        "h": 24,
+        "right": 453.7,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 463.7,
+        "y": 194.5,
+        "w": 43.7,
+        "h": 34,
+        "right": 507.41,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 475.41,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 507.41,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 519.41,
+        "y": 194.5,
+        "w": 124.59,
+        "h": 34,
+        "right": 644,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -152.59,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 465.7,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 469.6,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@640": {
+      "viewport": {
+        "w": 640,
+        "h": 780
+      },
+      "docScrollWidth": 640,
+      "docOverflow": 0,
+      "header": {
+        "x": 20,
+        "y": 177.5,
+        "w": 600,
+        "h": 73,
+        "right": 620,
+        "bottom": 250.5
+      },
+      "row": {
+        "x": 44,
+        "y": 187.5,
+        "w": 423.41,
+        "h": 48,
+        "right": 467.41,
+        "bottom": 235.5
+      },
+      "strong": {
+        "x": 44,
+        "y": 187.5,
+        "w": 379.41,
+        "h": 48,
+        "right": 423.41,
+        "bottom": 235.5
+      },
+      "slot": {
+        "x": 433.41,
+        "y": 194.5,
+        "w": 34,
+        "h": 34,
+        "right": 467.41,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 435.41,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 467.41,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 479.41,
+        "y": 194.5,
+        "w": 124.59,
+        "h": 34,
+        "right": 604,
+        "bottom": 228.5
+      },
+      "overlapActions": -12,
+      "overflowRow": 0,
+      "overflowHeader": -152.59,
+      "gapToActions": 12,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 434.4,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@600": {
+      "viewport": {
+        "w": 600,
+        "h": 780
+      },
+      "docScrollWidth": 600,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 186.5,
+        "w": 576,
+        "h": 55,
+        "right": 588,
+        "bottom": 241.5
+      },
+      "row": {
+        "x": 28,
+        "y": 194.5,
+        "w": 472,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 199.5,
+        "w": 364.17,
+        "h": 24,
+        "right": 392.17,
+        "bottom": 223.5
+      },
+      "slot": {
+        "x": 402.17,
+        "y": 194.5,
+        "w": 97.83,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "star": {
+        "x": 468,
+        "y": 194.5,
+        "w": 32,
+        "h": 34,
+        "right": 500,
+        "bottom": 228.5
+      },
+      "actions": {
+        "x": 508,
+        "y": 194.5,
+        "w": 72,
+        "h": 34,
+        "right": 580,
+        "bottom": 228.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 404.2,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 435.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@560": {
+      "viewport": {
+        "w": 560,
+        "h": 780
+      },
+      "docScrollWidth": 560,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 169.5,
+        "w": 536,
+        "h": 55,
+        "right": 548,
+        "bottom": 224.5
+      },
+      "row": {
+        "x": 28,
+        "y": 177.5,
+        "w": 432,
+        "h": 34,
+        "right": 460,
+        "bottom": 211.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 182.5,
+        "w": 364.17,
+        "h": 24,
+        "right": 392.17,
+        "bottom": 206.5
+      },
+      "slot": {
+        "x": 402.17,
+        "y": 177.5,
+        "w": 57.83,
+        "h": 34,
+        "right": 460,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 428,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 460,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 468,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 540,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 404.2,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        },
+        {
+          "x": 415.1,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@520": {
+      "viewport": {
+        "w": 520,
+        "h": 780
+      },
+      "docScrollWidth": 520,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 496,
+        "h": 69,
+        "right": 508,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 392,
+        "h": 48,
+        "right": 420,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 348,
+        "h": 48,
+        "right": 376,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 386,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 420,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 388,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 420,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 428,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 500,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 387,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@480": {
+      "viewport": {
+        "w": 480,
+        "h": 780
+      },
+      "docScrollWidth": 480,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 456,
+        "h": 69,
+        "right": 468,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 352,
+        "h": 48,
+        "right": 380,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 308,
+        "h": 48,
+        "right": 336,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 346,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 380,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 348,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 380,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 388,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 460,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 347,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@440": {
+      "viewport": {
+        "w": 440,
+        "h": 780
+      },
+      "docScrollWidth": 440,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 416,
+        "h": 69,
+        "right": 428,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 312,
+        "h": 48,
+        "right": 340,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 268,
+        "h": 48,
+        "right": 296,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 306,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 340,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 308,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 340,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 348,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 420,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 307,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@420": {
+      "viewport": {
+        "w": 420,
+        "h": 780
+      },
+      "docScrollWidth": 420,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 162.5,
+        "w": 396,
+        "h": 69,
+        "right": 408,
+        "bottom": 231.5
+      },
+      "row": {
+        "x": 28,
+        "y": 170.5,
+        "w": 292,
+        "h": 48,
+        "right": 320,
+        "bottom": 218.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 170.5,
+        "w": 248,
+        "h": 48,
+        "right": 276,
+        "bottom": 218.5
+      },
+      "slot": {
+        "x": 286,
+        "y": 177.5,
+        "w": 34,
+        "h": 34,
+        "right": 320,
+        "bottom": 211.5
+      },
+      "star": {
+        "x": 288,
+        "y": 177.5,
+        "w": 32,
+        "h": 34,
+        "right": 320,
+        "bottom": 211.5
+      },
+      "actions": {
+        "x": 328,
+        "y": 177.5,
+        "w": 72,
+        "h": 34,
+        "right": 400,
+        "bottom": 211.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 287,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@400": {
+      "viewport": {
+        "w": 400,
+        "h": 780
+      },
+      "docScrollWidth": 400,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 145.5,
+        "w": 376,
+        "h": 69,
+        "right": 388,
+        "bottom": 214.5
+      },
+      "row": {
+        "x": 28,
+        "y": 153.5,
+        "w": 272,
+        "h": 48,
+        "right": 300,
+        "bottom": 201.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 153.5,
+        "w": 228,
+        "h": 48,
+        "right": 256,
+        "bottom": 201.5
+      },
+      "slot": {
+        "x": 266,
+        "y": 160.5,
+        "w": 34,
+        "h": 34,
+        "right": 300,
+        "bottom": 194.5
+      },
+      "star": {
+        "x": 268,
+        "y": 160.5,
+        "w": 32,
+        "h": 34,
+        "right": 300,
+        "bottom": 194.5
+      },
+      "actions": {
+        "x": 308,
+        "y": 160.5,
+        "w": 72,
+        "h": 34,
+        "right": 380,
+        "bottom": 194.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 267,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@380": {
+      "viewport": {
+        "w": 380,
+        "h": 780
+      },
+      "docScrollWidth": 380,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 145.5,
+        "w": 356,
+        "h": 69,
+        "right": 368,
+        "bottom": 214.5
+      },
+      "row": {
+        "x": 28,
+        "y": 153.5,
+        "w": 252,
+        "h": 48,
+        "right": 280,
+        "bottom": 201.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 153.5,
+        "w": 208,
+        "h": 48,
+        "right": 236,
+        "bottom": 201.5
+      },
+      "slot": {
+        "x": 246,
+        "y": 160.5,
+        "w": 34,
+        "h": 34,
+        "right": 280,
+        "bottom": 194.5
+      },
+      "star": {
+        "x": 248,
+        "y": 160.5,
+        "w": 32,
+        "h": 34,
+        "right": 280,
+        "bottom": 194.5
+      },
+      "actions": {
+        "x": 288,
+        "y": 160.5,
+        "w": 72,
+        "h": 34,
+        "right": 360,
+        "bottom": 194.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 247,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@360": {
+      "viewport": {
+        "w": 360,
+        "h": 780
+      },
+      "docScrollWidth": 360,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 87.5,
+        "w": 336,
+        "h": 93,
+        "right": 348,
+        "bottom": 180.5
+      },
+      "row": {
+        "x": 28,
+        "y": 95.5,
+        "w": 232,
+        "h": 72,
+        "right": 260,
+        "bottom": 167.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 95.5,
+        "w": 188,
+        "h": 72,
+        "right": 216,
+        "bottom": 167.5
+      },
+      "slot": {
+        "x": 226,
+        "y": 114.5,
+        "w": 34,
+        "h": 34,
+        "right": 260,
+        "bottom": 148.5
+      },
+      "star": {
+        "x": 228,
+        "y": 114.5,
+        "w": 32,
+        "h": 34,
+        "right": 260,
+        "bottom": 148.5
+      },
+      "actions": {
+        "x": 268,
+        "y": 114.5,
+        "w": 72,
+        "h": 34,
+        "right": 340,
+        "bottom": 148.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 227,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@340": {
+      "viewport": {
+        "w": 340,
+        "h": 780
+      },
+      "docScrollWidth": 340,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 78.5,
+        "w": 316,
+        "h": 93,
+        "right": 328,
+        "bottom": 171.5
+      },
+      "row": {
+        "x": 28,
+        "y": 86.5,
+        "w": 212,
+        "h": 72,
+        "right": 240,
+        "bottom": 158.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 86.5,
+        "w": 168,
+        "h": 72,
+        "right": 196,
+        "bottom": 158.5
+      },
+      "slot": {
+        "x": 206,
+        "y": 105.5,
+        "w": 34,
+        "h": 34,
+        "right": 240,
+        "bottom": 139.5
+      },
+      "star": {
+        "x": 208,
+        "y": 105.5,
+        "w": 32,
+        "h": 34,
+        "right": 240,
+        "bottom": 139.5
+      },
+      "actions": {
+        "x": 248,
+        "y": 105.5,
+        "w": 72,
+        "h": 34,
+        "right": 320,
+        "bottom": 139.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 207,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    },
+    "hosts-uk@320": {
+      "viewport": {
+        "w": 320,
+        "h": 780
+      },
+      "docScrollWidth": 320,
+      "docOverflow": 0,
+      "header": {
+        "x": 12,
+        "y": 78.5,
+        "w": 296,
+        "h": 93,
+        "right": 308,
+        "bottom": 171.5
+      },
+      "row": {
+        "x": 28,
+        "y": 86.5,
+        "w": 192,
+        "h": 72,
+        "right": 220,
+        "bottom": 158.5
+      },
+      "strong": {
+        "x": 28,
+        "y": 86.5,
+        "w": 148,
+        "h": 72,
+        "right": 176,
+        "bottom": 158.5
+      },
+      "slot": {
+        "x": 186,
+        "y": 105.5,
+        "w": 34,
+        "h": 34,
+        "right": 220,
+        "bottom": 139.5
+      },
+      "star": {
+        "x": 188,
+        "y": 105.5,
+        "w": 32,
+        "h": 34,
+        "right": 220,
+        "bottom": 139.5
+      },
+      "actions": {
+        "x": 228,
+        "y": 105.5,
+        "w": 72,
+        "h": 34,
+        "right": 300,
+        "bottom": 139.5
+      },
+      "overlapActions": -8,
+      "overflowRow": 0,
+      "overflowHeader": -88,
+      "gapToActions": 8,
+      "spanDisplay": "none",
+      "svgDisplay": "block",
+      "starFlexGrow": "0",
+      "starFlexShrink": "1",
+      "starContainer": "normal",
+      "slotContainer": "inline-size",
+      "rowContainer": "normal",
+      "blankSamples": [
+        {
+          "x": 187,
+          "tag": "SPAN",
+          "cls": "dshRemoteStarSlot",
+          "hitsStar": false
+        }
+      ],
+      "blankHitsStar": false
+    }
+  }
+}

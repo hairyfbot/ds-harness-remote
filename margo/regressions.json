@@ -1,7 +1,7 @@
 {
   "chrome": "159.0.8154.108",
   "before": "c6645a59",
-  "after": "39941699d62515630afb6cf4603bf4621a7c8403",
+  "after": "10d66ce75acd925600e0683bb88343ab3a873a72",
   "checks": "all passed",
   "beforeData": {
     "zeroConnected": {
@@ -220,7 +220,11 @@
           "right": 716,
           "bottom": 228.5
         },
+        "slot": null,
         "starGrow": "1",
+        "starShrink": "1",
+        "starContainer": "inline-size",
+        "slotContainer": null,
         "rowContainer": "normal"
       },
       "blankHover": {
@@ -488,11 +492,22 @@
           "right": 716,
           "bottom": 228.5
         },
+        "slot": {
+          "x": 371.06,
+          "y": 194.5,
+          "w": 268.94,
+          "h": 34,
+          "right": 640,
+          "bottom": 228.5
+        },
         "starGrow": "0",
-        "rowContainer": "inline-size"
+        "starShrink": "1",
+        "starContainer": "normal",
+        "slotContainer": "inline-size",
+        "rowContainer": "normal"
       },
       "blankHover": {
-        "hitTag": "DIV",
+        "hitTag": "SPAN",
         "hitsStar": false,
         "starColor": "rgb(97, 102, 107)",
         "starDecoration": "none",
@@ -513,7 +528,7 @@
       },
       "narrow": {
         "starW": 32,
-        "starRight": 258,
+        "starRight": 260,
         "spanDisplay": "none",
         "svgDisplay": "block",
         "svgRect": {
