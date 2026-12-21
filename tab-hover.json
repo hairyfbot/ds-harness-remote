@@ -1,0 +1,543 @@
+{
+  "chrome": "159.0.8154.108",
+  "before": {
+    "workbench": {
+      "normal": [
+        {
+          "id": "dsh-remote-pairing-tab",
+          "text": "DSH Go",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            170,
+            217.5,
+            126.34,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-oauth:zhihu-tab",
+          "text": "知乎",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            296.34,
+            217.5,
+            103.11,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-oauth:github-tab",
+          "text": "GitHub",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            399.45,
+            217.5,
+            121.44,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-password-tab",
+          "text": "账号密码",
+          "active": true,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+          "fontWeight": "600",
+          "cursor": "pointer",
+          "box": [
+            520.89,
+            217.5,
+            129.11,
+            38
+          ]
+        }
+      ],
+      "hovered": {
+        "DSH Go": {
+          "id": "dsh-remote-pairing-tab",
+          "text": "DSH Go",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            170,
+            217.5,
+            126.34,
+            38
+          ]
+        },
+        "知乎": {
+          "id": "dsh-remote-oauth:zhihu-tab",
+          "text": "知乎",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            296.34,
+            217.5,
+            103.11,
+            38
+          ]
+        },
+        "GitHub": {
+          "id": "dsh-remote-oauth:github-tab",
+          "text": "GitHub",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            399.45,
+            217.5,
+            121.44,
+            38
+          ]
+        },
+        "账号密码": {
+          "id": "dsh-remote-password-tab",
+          "text": "账号密码",
+          "active": true,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+          "fontWeight": "600",
+          "cursor": "pointer",
+          "box": [
+            520.89,
+            217.5,
+            129.11,
+            38
+          ]
+        }
+      }
+    },
+    "settings": {
+      "normal": [
+        {
+          "id": "dsh-remote-settings-device-pairing-tab",
+          "text": "DSH Go",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            170,
+            741.73,
+            126.34,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-settings-oauth:zhihu-tab",
+          "text": "知乎",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            296.34,
+            741.73,
+            103.11,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-settings-oauth:github-tab",
+          "text": "GitHub",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            399.45,
+            741.73,
+            121.44,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-settings-password-tab",
+          "text": "账号密码",
+          "active": true,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+          "fontWeight": "600",
+          "cursor": "pointer",
+          "box": [
+            520.89,
+            741.73,
+            129.11,
+            38
+          ]
+        }
+      ],
+      "hovered": {
+        "DSH Go": {
+          "id": "dsh-remote-settings-device-pairing-tab",
+          "text": "DSH Go",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            170,
+            741.73,
+            126.34,
+            38
+          ]
+        },
+        "知乎": {
+          "id": "dsh-remote-settings-oauth:zhihu-tab",
+          "text": "知乎",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            296.34,
+            741.73,
+            103.11,
+            38
+          ]
+        },
+        "GitHub": {
+          "id": "dsh-remote-settings-oauth:github-tab",
+          "text": "GitHub",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            399.45,
+            741.73,
+            121.44,
+            38
+          ]
+        },
+        "账号密码": {
+          "id": "dsh-remote-settings-password-tab",
+          "text": "账号密码",
+          "active": true,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+          "fontWeight": "600",
+          "cursor": "pointer",
+          "box": [
+            520.89,
+            741.73,
+            129.11,
+            38
+          ]
+        }
+      }
+    }
+  },
+  "after": {
+    "workbench": {
+      "normal": [
+        {
+          "id": "dsh-remote-pairing-tab",
+          "text": "DSH Go",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            170,
+            217.5,
+            126.34,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-oauth:zhihu-tab",
+          "text": "知乎",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            296.34,
+            217.5,
+            103.11,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-oauth:github-tab",
+          "text": "GitHub",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            399.45,
+            217.5,
+            121.44,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-password-tab",
+          "text": "账号密码",
+          "active": true,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+          "fontWeight": "600",
+          "cursor": "pointer",
+          "box": [
+            520.89,
+            217.5,
+            129.11,
+            38
+          ]
+        }
+      ],
+      "hovered": {
+        "DSH Go": {
+          "id": "dsh-remote-pairing-tab",
+          "text": "DSH Go",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            170,
+            217.5,
+            126.34,
+            38
+          ]
+        },
+        "知乎": {
+          "id": "dsh-remote-oauth:zhihu-tab",
+          "text": "知乎",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            296.34,
+            217.5,
+            103.11,
+            38
+          ]
+        },
+        "GitHub": {
+          "id": "dsh-remote-oauth:github-tab",
+          "text": "GitHub",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            399.45,
+            217.5,
+            121.44,
+            38
+          ]
+        },
+        "账号密码": {
+          "id": "dsh-remote-password-tab",
+          "text": "账号密码",
+          "active": true,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+          "fontWeight": "600",
+          "cursor": "pointer",
+          "box": [
+            520.89,
+            217.5,
+            129.11,
+            38
+          ]
+        }
+      }
+    },
+    "settings": {
+      "normal": [
+        {
+          "id": "dsh-remote-settings-device-pairing-tab",
+          "text": "DSH Go",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            170,
+            741.73,
+            126.34,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-settings-oauth:zhihu-tab",
+          "text": "知乎",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            296.34,
+            741.73,
+            103.11,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-settings-oauth:github-tab",
+          "text": "GitHub",
+          "active": false,
+          "color": "rgb(97, 102, 107)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            399.45,
+            741.73,
+            121.44,
+            38
+          ]
+        },
+        {
+          "id": "dsh-remote-settings-password-tab",
+          "text": "账号密码",
+          "active": true,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "backgroundImage": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+          "fontWeight": "600",
+          "cursor": "pointer",
+          "box": [
+            520.89,
+            741.73,
+            129.11,
+            38
+          ]
+        }
+      ],
+      "hovered": {
+        "DSH Go": {
+          "id": "dsh-remote-settings-device-pairing-tab",
+          "text": "DSH Go",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            170,
+            741.73,
+            126.34,
+            38
+          ]
+        },
+        "知乎": {
+          "id": "dsh-remote-settings-oauth:zhihu-tab",
+          "text": "知乎",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            296.34,
+            741.73,
+            103.11,
+            38
+          ]
+        },
+        "GitHub": {
+          "id": "dsh-remote-settings-oauth:github-tab",
+          "text": "GitHub",
+          "active": false,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "none",
+          "fontWeight": "400",
+          "cursor": "pointer",
+          "box": [
+            399.45,
+            741.73,
+            121.44,
+            38
+          ]
+        },
+        "账号密码": {
+          "id": "dsh-remote-settings-password-tab",
+          "text": "账号密码",
+          "active": true,
+          "color": "rgb(15, 17, 21)",
+          "backgroundColor": "rgba(38, 49, 72, 0.06)",
+          "backgroundImage": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+          "fontWeight": "600",
+          "cursor": "pointer",
+          "box": [
+            520.89,
+            741.73,
+            129.11,
+            38
+          ]
+        }
+      }
+    }
+  }
+}
