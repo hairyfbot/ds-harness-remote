@@ -1,0 +1,549 @@
+{
+  "chrome": "159.0.8154.108",
+  "before": "c6645a59",
+  "after": "39941699d62515630afb6cf4603bf4621a7c8403",
+  "checks": "all passed",
+  "beforeData": {
+    "zeroConnected": {
+      "text": "0 台已连接",
+      "disabled": true,
+      "color": "color(srgb 0.102039 0.476078 0.248392)",
+      "decoration": "none",
+      "expandable": null,
+      "tooltip": ""
+    },
+    "busyRefresh": {
+      "idle": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        }
+      ],
+      "busy": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": true,
+          "className": "",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": true,
+          "className": "",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        }
+      ],
+      "busyState": {
+        "busy": "true",
+        "refreshBusy": "true",
+        "refreshDisabled": true
+      },
+      "settled": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        }
+      ]
+    },
+    "busyToggle": {
+      "busy": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": true,
+          "className": "",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": true,
+          "className": "",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        }
+      ],
+      "busyState": {
+        "checked": "true",
+        "switchDisabled": true,
+        "labelDisabled": null
+      },
+      "settled": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        }
+      ]
+    },
+    "star": {
+      "rects": {
+        "row": {
+          "x": 74,
+          "y": 194.5,
+          "w": 566,
+          "h": 34,
+          "right": 640,
+          "bottom": 228.5
+        },
+        "strong": {
+          "x": 74,
+          "y": 199.5,
+          "w": 287.06,
+          "h": 24,
+          "right": 361.06,
+          "bottom": 223.5
+        },
+        "star": {
+          "x": 371.06,
+          "y": 194.5,
+          "w": 268.94,
+          "h": 34,
+          "right": 640,
+          "bottom": 228.5
+        },
+        "action": {
+          "x": 652,
+          "y": 194.5,
+          "w": 64,
+          "h": 34,
+          "right": 716,
+          "bottom": 228.5
+        },
+        "starGrow": "1",
+        "rowContainer": "normal"
+      },
+      "blankHover": {
+        "hitTag": "A",
+        "hitsStar": true,
+        "starColor": "rgb(15, 17, 21)",
+        "starDecoration": "underline",
+        "starCursor": "pointer"
+      },
+      "textPoint": {
+        "x": 391.06,
+        "y": 211.5
+      },
+      "textHit": {
+        "tag": "SPAN",
+        "inStar": true,
+        "text": "开源项目，欢迎Star~"
+      },
+      "textHover": {
+        "color": "rgb(15, 17, 21)",
+        "decoration": "underline"
+      },
+      "narrow": {
+        "starW": 34,
+        "starRight": 260,
+        "spanDisplay": "none",
+        "svgDisplay": "block",
+        "svgRect": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    "labelToggle": {
+      "afterLabelClick": {
+        "checked": "true",
+        "calls": [],
+        "role": "switch",
+        "ariaLabel": "允许控制本机"
+      },
+      "afterKeyboard": {
+        "checked": "false",
+        "calls": [
+          {
+            "enabled": false
+          }
+        ]
+      }
+    }
+  },
+  "afterData": {
+    "zeroConnected": {
+      "text": "0 台已连接",
+      "disabled": true,
+      "color": "rgb(97, 102, 107)",
+      "decoration": "none",
+      "expandable": null,
+      "tooltip": ""
+    },
+    "busyRefresh": {
+      "idle": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "isOffline",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        }
+      ],
+      "busy": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": true,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "isOffline",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": true,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        }
+      ],
+      "busyState": {
+        "busy": "true",
+        "refreshBusy": "true",
+        "refreshDisabled": true
+      },
+      "settled": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "isOffline",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        }
+      ]
+    },
+    "busyToggle": {
+      "busy": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": true,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "isOffline",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": true,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        }
+      ],
+      "busyState": {
+        "checked": "true",
+        "switchDisabled": true,
+        "labelDisabled": "true"
+      },
+      "settled": [
+        {
+          "name": "家中工作站",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        },
+        {
+          "name": "办公室 Mac mini",
+          "status": "离线",
+          "disabled": true,
+          "className": "isOffline",
+          "opacity": "0.55",
+          "nameColor": "rgb(97, 102, 107)",
+          "statusColor": "rgb(129, 133, 140)",
+          "dotColor": "rgb(129, 133, 140)"
+        },
+        {
+          "name": "随身笔记本",
+          "status": "在线",
+          "disabled": false,
+          "className": "",
+          "opacity": "1",
+          "nameColor": "rgb(15, 17, 21)",
+          "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+          "dotColor": "color(srgb 0.102039 0.476078 0.248392)"
+        }
+      ]
+    },
+    "star": {
+      "rects": {
+        "row": {
+          "x": 74,
+          "y": 194.5,
+          "w": 566,
+          "h": 34,
+          "right": 640,
+          "bottom": 228.5
+        },
+        "strong": {
+          "x": 74,
+          "y": 199.5,
+          "w": 287.06,
+          "h": 24,
+          "right": 361.06,
+          "bottom": 223.5
+        },
+        "star": {
+          "x": 371.06,
+          "y": 194.5,
+          "w": 115.11,
+          "h": 34,
+          "right": 486.17,
+          "bottom": 228.5
+        },
+        "action": {
+          "x": 652,
+          "y": 194.5,
+          "w": 64,
+          "h": 34,
+          "right": 716,
+          "bottom": 228.5
+        },
+        "starGrow": "0",
+        "rowContainer": "inline-size"
+      },
+      "blankHover": {
+        "hitTag": "DIV",
+        "hitsStar": false,
+        "starColor": "rgb(97, 102, 107)",
+        "starDecoration": "none",
+        "starCursor": "pointer"
+      },
+      "textPoint": {
+        "x": 391.06,
+        "y": 211.5
+      },
+      "textHit": {
+        "tag": "SPAN",
+        "inStar": true,
+        "text": "开源项目，欢迎Star~"
+      },
+      "textHover": {
+        "color": "rgb(15, 17, 21)",
+        "decoration": "underline"
+      },
+      "narrow": {
+        "starW": 32,
+        "starRight": 258,
+        "spanDisplay": "none",
+        "svgDisplay": "block",
+        "svgRect": {
+          "w": 16,
+          "h": 16
+        }
+      }
+    },
+    "labelToggle": {
+      "afterLabelClick": {
+        "checked": "false",
+        "calls": [
+          {
+            "enabled": false
+          }
+        ],
+        "role": "switch",
+        "ariaLabel": "允许控制本机"
+      },
+      "afterKeyboard": {
+        "checked": "true",
+        "calls": [
+          {
+            "enabled": false
+          },
+          {
+            "enabled": true
+          }
+        ]
+      }
+    }
+  }
+}
