@@ -1,0 +1,719 @@
+{
+  "chrome": "159.0.8154.108",
+  "beforeHead": "e939d125",
+  "afterHead": "247c0ad5",
+  "before": {
+    "hostList": {
+      "list": {
+        "background": "rgb(255, 255, 255)",
+        "radius": "12px",
+        "borderTop": "0px"
+      },
+      "rows": [
+        {
+          "rect": {
+            "x": 84,
+            "y": 307,
+            "w": 652,
+            "h": 68,
+            "bottom": 375,
+            "right": 736
+          },
+          "borderBottom": "0px",
+          "opacity": "1",
+          "statusRight": 724
+        },
+        {
+          "rect": {
+            "x": 84,
+            "y": 375,
+            "w": 652,
+            "h": 68,
+            "bottom": 443,
+            "right": 736
+          },
+          "borderBottom": "0px",
+          "opacity": "1",
+          "statusRight": 724
+        },
+        {
+          "rect": {
+            "x": 84,
+            "y": 443,
+            "w": 652,
+            "h": 68,
+            "bottom": 511,
+            "right": 736
+          },
+          "borderBottom": "0px",
+          "opacity": "1",
+          "statusRight": 724
+        }
+      ],
+      "onlineText": "在线",
+      "onlineColor": "rgb(34, 197, 94)",
+      "modalBg": "rgb(255, 255, 255)",
+      "toolbar": {
+        "countY": 235,
+        "manageY": null,
+        "toggleY": null,
+        "countRight": 724,
+        "listRight": 746
+      },
+      "headerDescription": "选择想要连接主机和工作目录。",
+      "onlineContrast": 2.28
+    },
+    "emptyMenu": {
+      "panel": {
+        "x": 406,
+        "y": 362,
+        "w": 340,
+        "h": 224,
+        "bottom": 586,
+        "right": 746
+      },
+      "modal": {
+        "x": 50,
+        "y": 237,
+        "w": 720,
+        "h": 306,
+        "bottom": 543,
+        "right": 770
+      },
+      "viewport": {
+        "w": 820,
+        "h": 780
+      },
+      "overflowBeyondModalBottom": 43,
+      "clippedInModal": true,
+      "lastRowVisible": false,
+      "scrollable": false,
+      "connectedColor": "rgb(34, 197, 94)",
+      "panelBg": "rgb(255, 255, 255)",
+      "connectedContrast": 2.28
+    },
+    "qrToPassword": {
+      "workbench": {
+        "beforeClick": {
+          "page": {
+            "x": 50,
+            "y": 83.5,
+            "w": 720,
+            "h": 613
+          },
+          "inline": null,
+          "heading": {
+            "x": 190,
+            "y": 186.5,
+            "w": 440,
+            "h": 21
+          },
+          "tabs": {
+            "x": 190,
+            "y": 217.5,
+            "w": 440,
+            "h": 39
+          },
+          "hintH": null,
+          "strong": [
+            "700",
+            "rgb(15, 17, 21)"
+          ],
+          "span": [
+            "400",
+            "rgb(97, 102, 107)"
+          ]
+        },
+        "afterClick": {
+          "page": {
+            "x": 50,
+            "y": 151,
+            "w": 720,
+            "h": 478
+          },
+          "inline": null,
+          "heading": {
+            "x": 190,
+            "y": 254,
+            "w": 440,
+            "h": 21
+          },
+          "tabs": {
+            "x": 190,
+            "y": 285,
+            "w": 440,
+            "h": 39
+          },
+          "hintH": 39,
+          "strong": [
+            "700",
+            "rgb(15, 17, 21)"
+          ],
+          "span": [
+            "400",
+            "rgb(97, 102, 107)"
+          ]
+        },
+        "tabShift": 67.5,
+        "pointer": {
+          "tag": "MAIN",
+          "id": "",
+          "hovered": true,
+          "selected": null
+        }
+      },
+      "settings": {
+        "beforeClick": {
+          "page": null,
+          "inline": {
+            "x": 190,
+            "y": 631.03,
+            "w": 440,
+            "h": 455
+          },
+          "heading": null,
+          "tabs": {
+            "x": 190,
+            "y": 631.03,
+            "w": 440,
+            "h": 39
+          },
+          "hintH": null,
+          "strong": null,
+          "span": null
+        },
+        "afterClick": {
+          "page": null,
+          "inline": {
+            "x": 190,
+            "y": 631.03,
+            "w": 440,
+            "h": 320
+          },
+          "heading": null,
+          "tabs": {
+            "x": 190,
+            "y": 631.03,
+            "w": 440,
+            "h": 39
+          },
+          "hintH": 39,
+          "strong": null,
+          "span": null
+        },
+        "tabShift": 0,
+        "pointer": {
+          "tag": "BUTTON",
+          "id": "dsh-remote-settings-password-tab",
+          "hovered": true,
+          "selected": "true"
+        }
+      }
+    },
+    "passwordOnly": {
+      "workbench": {
+        "tabCount": 1,
+        "tabCenterOffset": -194,
+        "activeBackground": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+        "tabsBorder": "rgba(0, 0, 0, 0.1)",
+        "noteCenterOffset": 0,
+        "noteAlign": "start",
+        "noteText": "暂无可用的扫码登录方式，请使用邮箱和密码。",
+        "hintH": 39,
+        "inputAlign": [
+          "start",
+          "start"
+        ]
+      },
+      "settings": {
+        "tabCount": 1,
+        "tabCenterOffset": -194,
+        "activeBackground": "linear-gradient(rgb(15, 17, 21) 0px, rgb(15, 17, 21) 0px)",
+        "tabsBorder": "rgba(0, 0, 0, 0.1)",
+        "noteCenterOffset": null,
+        "noteAlign": null,
+        "noteText": null,
+        "hintH": 39,
+        "inputAlign": [
+          "start",
+          "start"
+        ]
+      }
+    },
+    "twoFactor": {
+      "workbench": {
+        "title": null,
+        "hint": null,
+        "buttons": [
+          {
+            "text": "重新输入密码",
+            "primary": false
+          },
+          {
+            "text": "开始登录",
+            "primary": true
+          }
+        ],
+        "nextAfterInput": "重新输入密码",
+        "hasPasswordFields": 1
+      },
+      "settings": {
+        "title": null,
+        "hint": null,
+        "buttons": [
+          {
+            "text": "重新输入密码",
+            "primary": false
+          },
+          {
+            "text": "开始登录",
+            "primary": true
+          }
+        ],
+        "nextAfterInput": "重新输入密码",
+        "hasPasswordFields": 1
+      }
+    },
+    "domain": {
+      "workbench": {
+        "viewportW": 360,
+        "docWidth": 360,
+        "linkText": "https://remote.example-company.test",
+        "linkClientWidth": 72,
+        "linkScrollWidth": 192,
+        "truncated": true,
+        "twoLines": false
+      },
+      "settings": {
+        "viewportW": 360,
+        "docWidth": 360,
+        "linkText": "https://remote.example-company.test",
+        "linkClientWidth": 112,
+        "linkScrollWidth": 192,
+        "truncated": true,
+        "twoLines": false
+      }
+    },
+    "settingsRefreshFailure": {
+      "buttonText": "重新获取登录方式",
+      "errorText": "读取设置时连接中断，请重新加载设置。",
+      "gap": -301,
+      "errorInsideInline": false
+    },
+    "pairing": {
+      "workbench-claimed": [
+        {
+          "text": "确认绑定",
+          "x": 190,
+          "w": 214,
+          "y": 541.75
+        },
+        {
+          "text": "取消配对",
+          "x": 416,
+          "w": 214,
+          "y": 541.75
+        }
+      ],
+      "workbench-approved": [
+        {
+          "text": "恢复原提交结果",
+          "x": 190,
+          "w": 121,
+          "y": 489.25
+        },
+        {
+          "text": "取消配对",
+          "x": 323,
+          "w": 82,
+          "y": 489.25
+        }
+      ],
+      "settings-claimed": [
+        {
+          "text": "确认绑定",
+          "x": 190,
+          "w": 214,
+          "y": 955.28
+        },
+        {
+          "text": "取消配对",
+          "x": 416,
+          "w": 214,
+          "y": 955.28
+        }
+      ],
+      "settings-approved": [
+        {
+          "text": "恢复原提交结果",
+          "x": 190,
+          "w": 121,
+          "y": 902.78
+        },
+        {
+          "text": "取消配对",
+          "x": 323,
+          "w": 82,
+          "y": 902.78
+        }
+      ]
+    }
+  },
+  "after": {
+    "hostList": {
+      "list": {
+        "background": "rgba(0, 0, 0, 0)",
+        "radius": "0px",
+        "borderTop": "1px"
+      },
+      "rows": [
+        {
+          "rect": {
+            "x": 74,
+            "y": 326.5,
+            "w": 672,
+            "h": 64,
+            "bottom": 390.5,
+            "right": 746
+          },
+          "borderBottom": "1px",
+          "opacity": "1",
+          "statusRight": 742
+        },
+        {
+          "rect": {
+            "x": 74,
+            "y": 390.5,
+            "w": 672,
+            "h": 64,
+            "bottom": 454.5,
+            "right": 746
+          },
+          "borderBottom": "1px",
+          "opacity": "0.55",
+          "statusRight": 742
+        },
+        {
+          "rect": {
+            "x": 74,
+            "y": 454.5,
+            "w": 672,
+            "h": 64,
+            "bottom": 518.5,
+            "right": 746
+          },
+          "borderBottom": "1px",
+          "opacity": "1",
+          "statusRight": 742
+        }
+      ],
+      "onlineText": "在线",
+      "onlineColor": "color(srgb 0.102039 0.476078 0.248392)",
+      "modalBg": "rgb(255, 255, 255)",
+      "toolbar": {
+        "countY": 259.5,
+        "manageY": 259.5,
+        "toggleY": 259.5,
+        "countRight": 746,
+        "listRight": 746
+      },
+      "headerDescription": null,
+      "onlineContrast": 5.45
+    },
+    "emptyMenu": {
+      "panel": {
+        "x": 406,
+        "y": 386,
+        "w": 340,
+        "h": 224,
+        "bottom": 610,
+        "right": 746
+      },
+      "modal": {
+        "x": 50,
+        "y": 272.5,
+        "w": 720,
+        "h": 235,
+        "bottom": 507.5,
+        "right": 770
+      },
+      "viewport": {
+        "w": 820,
+        "h": 780
+      },
+      "overflowBeyondModalBottom": 102.5,
+      "clippedInModal": true,
+      "lastRowVisible": true,
+      "scrollable": false,
+      "connectedColor": "color(srgb 0.102039 0.476078 0.248392)",
+      "panelBg": "rgb(255, 255, 255)",
+      "connectedContrast": 5.45
+    },
+    "qrToPassword": {
+      "workbench": {
+        "beforeClick": {
+          "page": {
+            "x": 50,
+            "y": 83.5,
+            "w": 720,
+            "h": 613
+          },
+          "inline": null,
+          "heading": {
+            "x": 170,
+            "y": 186.5,
+            "w": 480,
+            "h": 21
+          },
+          "tabs": {
+            "x": 170,
+            "y": 217.5,
+            "w": 480,
+            "h": 39
+          },
+          "hintH": null,
+          "strong": [
+            "700",
+            "rgb(15, 17, 21)"
+          ],
+          "span": [
+            "700",
+            "rgb(15, 17, 21)"
+          ]
+        },
+        "afterClick": {
+          "page": {
+            "x": 50,
+            "y": 83.5,
+            "w": 720,
+            "h": 613
+          },
+          "inline": null,
+          "heading": {
+            "x": 170,
+            "y": 186.5,
+            "w": 480,
+            "h": 21
+          },
+          "tabs": {
+            "x": 170,
+            "y": 217.5,
+            "w": 480,
+            "h": 39
+          },
+          "hintH": 19.5,
+          "strong": [
+            "700",
+            "rgb(15, 17, 21)"
+          ],
+          "span": [
+            "700",
+            "rgb(15, 17, 21)"
+          ]
+        },
+        "tabShift": 0,
+        "pointer": {
+          "tag": "BUTTON",
+          "id": "dsh-remote-password-tab",
+          "hovered": true,
+          "selected": "true"
+        }
+      },
+      "settings": {
+        "beforeClick": {
+          "page": null,
+          "inline": {
+            "x": 170,
+            "y": 755.73,
+            "w": 480,
+            "h": 455
+          },
+          "heading": null,
+          "tabs": {
+            "x": 170,
+            "y": 755.73,
+            "w": 480,
+            "h": 39
+          },
+          "hintH": null,
+          "strong": null,
+          "span": null
+        },
+        "afterClick": {
+          "page": null,
+          "inline": {
+            "x": 170,
+            "y": 755.73,
+            "w": 480,
+            "h": 455
+          },
+          "heading": null,
+          "tabs": {
+            "x": 170,
+            "y": 755.73,
+            "w": 480,
+            "h": 39
+          },
+          "hintH": 19.5,
+          "strong": null,
+          "span": null
+        },
+        "tabShift": 0,
+        "pointer": {
+          "tag": "BUTTON",
+          "id": "dsh-remote-settings-password-tab",
+          "hovered": true,
+          "selected": "true"
+        }
+      }
+    },
+    "passwordOnly": {
+      "workbench": {
+        "tabCount": 0,
+        "tabCenterOffset": null,
+        "activeBackground": null,
+        "tabsBorder": null,
+        "noteCenterOffset": 0,
+        "noteAlign": "center",
+        "noteText": "暂无可用的扫码登录方式，请使用邮箱和密码。",
+        "hintH": 19.5,
+        "inputAlign": [
+          "start",
+          "start"
+        ]
+      },
+      "settings": {
+        "tabCount": 0,
+        "tabCenterOffset": null,
+        "activeBackground": null,
+        "tabsBorder": null,
+        "noteCenterOffset": 0,
+        "noteAlign": "center",
+        "noteText": "暂无可用的扫码登录方式，请使用邮箱和密码。",
+        "hintH": 19.5,
+        "inputAlign": [
+          "start",
+          "start"
+        ]
+      }
+    },
+    "twoFactor": {
+      "workbench": {
+        "title": "二次验证",
+        "hint": "请输入身份验证器生成的验证码，或使用恢复码。",
+        "buttons": [
+          {
+            "text": "确认登录",
+            "primary": true
+          },
+          {
+            "text": "重新输入密码",
+            "primary": false
+          }
+        ],
+        "nextAfterInput": "确认登录",
+        "hasPasswordFields": 0
+      },
+      "settings": {
+        "title": "二次验证",
+        "hint": "请输入身份验证器生成的验证码，或使用恢复码。",
+        "buttons": [
+          {
+            "text": "确认登录",
+            "primary": true
+          },
+          {
+            "text": "重新输入密码",
+            "primary": false
+          }
+        ],
+        "nextAfterInput": "确认登录",
+        "hasPasswordFields": 0
+      }
+    },
+    "domain": {
+      "workbench": {
+        "viewportW": 360,
+        "docWidth": 360,
+        "linkText": "https://remote.example-company.test",
+        "linkClientWidth": 192,
+        "linkScrollWidth": 192,
+        "truncated": false,
+        "twoLines": true
+      },
+      "settings": {
+        "viewportW": 360,
+        "docWidth": 360,
+        "linkText": "https://remote.example-company.test",
+        "linkClientWidth": 192,
+        "linkScrollWidth": 192,
+        "truncated": false,
+        "twoLines": true
+      }
+    },
+    "settingsRefreshFailure": {
+      "buttonText": "重新加载设置",
+      "errorText": "读取设置时连接中断，请重新加载设置。",
+      "gap": 12,
+      "errorInsideInline": true
+    },
+    "pairing": {
+      "workbench-claimed": [
+        {
+          "text": "确认绑定",
+          "x": 170,
+          "w": 235,
+          "y": 532.75
+        },
+        {
+          "text": "取消配对",
+          "x": 415,
+          "w": 235,
+          "y": 532.75
+        }
+      ],
+      "workbench-approved": [
+        {
+          "text": "恢复原提交结果",
+          "x": 170,
+          "w": 235,
+          "y": 487.25
+        },
+        {
+          "text": "取消配对",
+          "x": 415,
+          "w": 235,
+          "y": 487.25
+        }
+      ],
+      "settings-claimed": [
+        {
+          "text": "确认绑定",
+          "x": 170,
+          "w": 235,
+          "y": 1056.98
+        },
+        {
+          "text": "取消配对",
+          "x": 415,
+          "w": 235,
+          "y": 1056.98
+        }
+      ],
+      "settings-approved": [
+        {
+          "text": "恢复原提交结果",
+          "x": 170,
+          "w": 235,
+          "y": 1011.48
+        },
+        {
+          "text": "取消配对",
+          "x": 415,
+          "w": 235,
+          "y": 1011.48
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1177 @@
+{
+  "chrome": "159.0.8154.108",
+  "before": "10d66ce7",
+  "after": "247c0ad579688bace4bb340ff128348752f5e8fb",
+  "passwordOnly": {
+    "workbench": {
+      "before": {
+        "scopeClass": "dshRemoteEnable",
+        "scope": {
+          "x": 170,
+          "y": 186.5,
+          "w": 480,
+          "h": 486,
+          "bottom": 672.5
+        },
+        "page": {
+          "x": 50,
+          "y": 83.5,
+          "w": 720,
+          "h": 613,
+          "bottom": 696.5
+        },
+        "tabsExist": true,
+        "tabCount": 1,
+        "tabText": "账号密码",
+        "tablist": true,
+        "activeTabBackground": "none",
+        "activeTabBorder": "0px",
+        "panelRole": "tabpanel",
+        "panelAria": "dsh-remote-password-tab",
+        "heading": {
+          "x": 170,
+          "y": 186.5,
+          "w": 480,
+          "h": 21,
+          "bottom": 207.5
+        },
+        "content": {
+          "x": 170,
+          "y": 266.5,
+          "w": 480,
+          "h": 360,
+          "bottom": 626.5
+        },
+        "note": {
+          "x": 170,
+          "y": 284.5,
+          "w": 480,
+          "h": 19.5,
+          "bottom": 304
+        },
+        "panel": {
+          "x": 170,
+          "y": 318,
+          "w": 480,
+          "h": 175.5,
+          "bottom": 493.5
+        },
+        "input": {
+          "x": 170,
+          "y": 318,
+          "w": 480,
+          "h": 40,
+          "bottom": 358
+        },
+        "button": {
+          "x": 170,
+          "y": 422,
+          "w": 480,
+          "h": 40,
+          "bottom": 462
+        },
+        "hint": {
+          "x": 170,
+          "y": 474,
+          "w": 480,
+          "h": 19.5,
+          "bottom": 493.5
+        },
+        "service": {
+          "x": 170,
+          "y": 636.5,
+          "w": 480,
+          "h": 36,
+          "bottom": 672.5
+        },
+        "gapHeadingNote": 77,
+        "noteTopInset": 18,
+        "gapNotePanel": 14,
+        "gapHintService": 143,
+        "noteAlign": "center",
+        "inputAlign": [
+          "start",
+          "start"
+        ]
+      },
+      "after": {
+        "scopeClass": "dshRemoteEnable isSinglePassword",
+        "scope": {
+          "x": 170,
+          "y": 278.5,
+          "w": 480,
+          "h": 302,
+          "bottom": 580.5
+        },
+        "page": {
+          "x": 50,
+          "y": 175.5,
+          "w": 720,
+          "h": 429,
+          "bottom": 604.5
+        },
+        "tabsExist": false,
+        "tabCount": 0,
+        "tabText": null,
+        "tablist": false,
+        "activeTabBackground": null,
+        "activeTabBorder": null,
+        "panelRole": null,
+        "panelAria": null,
+        "heading": {
+          "x": 170,
+          "y": 278.5,
+          "w": 480,
+          "h": 21,
+          "bottom": 299.5
+        },
+        "content": {
+          "x": 170,
+          "y": 309.5,
+          "w": 480,
+          "h": 225,
+          "bottom": 534.5
+        },
+        "note": {
+          "x": 170,
+          "y": 319.5,
+          "w": 480,
+          "h": 19.5,
+          "bottom": 339
+        },
+        "panel": {
+          "x": 170,
+          "y": 353,
+          "w": 480,
+          "h": 175.5,
+          "bottom": 528.5
+        },
+        "input": {
+          "x": 170,
+          "y": 353,
+          "w": 480,
+          "h": 40,
+          "bottom": 393
+        },
+        "button": {
+          "x": 170,
+          "y": 457,
+          "w": 480,
+          "h": 40,
+          "bottom": 497
+        },
+        "hint": {
+          "x": 170,
+          "y": 509,
+          "w": 480,
+          "h": 19.5,
+          "bottom": 528.5
+        },
+        "service": {
+          "x": 170,
+          "y": 544.5,
+          "w": 480,
+          "h": 36,
+          "bottom": 580.5
+        },
+        "gapHeadingNote": 20,
+        "noteTopInset": 10,
+        "gapNotePanel": 14,
+        "gapHintService": 16,
+        "noteAlign": "center",
+        "inputAlign": [
+          "start",
+          "start"
+        ]
+      }
+    },
+    "settings": {
+      "before": {
+        "scopeClass": "dshRemoteInlineSignIn",
+        "scope": {
+          "x": 170,
+          "y": 324.73,
+          "w": 480,
+          "h": 455,
+          "bottom": 779.73
+        },
+        "page": null,
+        "tabsExist": true,
+        "tabCount": 1,
+        "tabText": "账号密码",
+        "tablist": true,
+        "activeTabBackground": "none",
+        "activeTabBorder": "0px",
+        "panelRole": "tabpanel",
+        "panelAria": "dsh-remote-settings-password-tab",
+        "heading": null,
+        "content": {
+          "x": 170,
+          "y": 373.73,
+          "w": 480,
+          "h": 360,
+          "bottom": 733.73
+        },
+        "note": {
+          "x": 170,
+          "y": 391.73,
+          "w": 480,
+          "h": 19.5,
+          "bottom": 411.23
+        },
+        "panel": {
+          "x": 170,
+          "y": 425.23,
+          "w": 480,
+          "h": 175.5,
+          "bottom": 600.73
+        },
+        "input": {
+          "x": 170,
+          "y": 425.23,
+          "w": 480,
+          "h": 40,
+          "bottom": 465.23
+        },
+        "button": {
+          "x": 170,
+          "y": 529.23,
+          "w": 480,
+          "h": 40,
+          "bottom": 569.23
+        },
+        "hint": {
+          "x": 170,
+          "y": 581.23,
+          "w": 480,
+          "h": 19.5,
+          "bottom": 600.73
+        },
+        "service": {
+          "x": 170,
+          "y": 743.73,
+          "w": 480,
+          "h": 36,
+          "bottom": 779.73
+        },
+        "gapHeadingNote": null,
+        "noteTopInset": 18,
+        "gapNotePanel": 14,
+        "gapHintService": 143,
+        "noteAlign": "center",
+        "inputAlign": [
+          "start",
+          "start"
+        ]
+      },
+      "after": {
+        "scopeClass": "dshRemoteInlineSignIn isSinglePassword",
+        "scope": {
+          "x": 170,
+          "y": 508.73,
+          "w": 480,
+          "h": 271,
+          "bottom": 779.73
+        },
+        "page": null,
+        "tabsExist": false,
+        "tabCount": 0,
+        "tabText": null,
+        "tablist": false,
+        "activeTabBackground": null,
+        "activeTabBorder": null,
+        "panelRole": null,
+        "panelAria": null,
+        "heading": null,
+        "content": {
+          "x": 170,
+          "y": 508.73,
+          "w": 480,
+          "h": 225,
+          "bottom": 733.73
+        },
+        "note": {
+          "x": 170,
+          "y": 518.73,
+          "w": 480,
+          "h": 19.5,
+          "bottom": 538.23
+        },
+        "panel": {
+          "x": 170,
+          "y": 552.23,
+          "w": 480,
+          "h": 175.5,
+          "bottom": 727.73
+        },
+        "input": {
+          "x": 170,
+          "y": 552.23,
+          "w": 480,
+          "h": 40,
+          "bottom": 592.23
+        },
+        "button": {
+          "x": 170,
+          "y": 656.23,
+          "w": 480,
+          "h": 40,
+          "bottom": 696.23
+        },
+        "hint": {
+          "x": 170,
+          "y": 708.23,
+          "w": 480,
+          "h": 19.5,
+          "bottom": 727.73
+        },
+        "service": {
+          "x": 170,
+          "y": 743.73,
+          "w": 480,
+          "h": 36,
+          "bottom": 779.73
+        },
+        "gapHeadingNote": null,
+        "noteTopInset": 10,
+        "gapNotePanel": 14,
+        "gapHintService": 16,
+        "noteAlign": "center",
+        "inputAlign": [
+          "start",
+          "start"
+        ]
+      }
+    }
+  },
+  "modelSharing": {
+    "zh820": {
+      "before": {
+        "summary": {
+          "x": 30,
+          "y": 592.28,
+          "w": 760,
+          "h": 40.23,
+          "right": 790,
+          "bottom": 632.52
+        },
+        "info": {
+          "x": 30,
+          "y": 592.28,
+          "w": 424.69,
+          "h": 40.23,
+          "right": 454.69,
+          "bottom": 632.52
+        },
+        "controls": {
+          "x": 462.69,
+          "y": 596.39,
+          "w": 270.31,
+          "h": 32,
+          "right": 733,
+          "bottom": 628.39
+        },
+        "switch": {
+          "x": 462.69,
+          "y": 601.39,
+          "w": 72,
+          "h": 22,
+          "right": 534.69,
+          "bottom": 623.39
+        },
+        "label": {
+          "x": 550.69,
+          "y": 603.69,
+          "w": 110.31,
+          "h": 17.39,
+          "right": 661,
+          "bottom": 621.08
+        },
+        "input": {
+          "value": "2",
+          "type": "number",
+          "min": "1",
+          "max": "32",
+          "ariaLabel": "最大并发数（1-32）",
+          "width": "64px",
+          "padding": "0px 6px",
+          "textAlign": "center",
+          "disabled": false
+        },
+        "meta": {
+          "x": 770,
+          "y": 602.39,
+          "w": 20,
+          "h": 20,
+          "right": 790,
+          "bottom": 622.39
+        },
+        "chevron": {
+          "x": 770,
+          "y": 602.39,
+          "w": 20,
+          "h": 20,
+          "right": 790,
+          "bottom": 622.39
+        },
+        "columns": "424.688px 270.312px 49px",
+        "columnGap": "8px",
+        "controlsPaddingEnd": "0px",
+        "gapInputToBoundary": 57,
+        "gapInputToChevron": 37,
+        "gapInfoToControls": 8,
+        "switchDisabled": false
+      },
+      "after": {
+        "summary": {
+          "x": 30,
+          "y": 592.28,
+          "w": 760,
+          "h": 40.23,
+          "right": 790,
+          "bottom": 632.52
+        },
+        "info": {
+          "x": 30,
+          "y": 592.28,
+          "w": 445.69,
+          "h": 40.23,
+          "right": 475.69,
+          "bottom": 632.52
+        },
+        "controls": {
+          "x": 487.69,
+          "y": 596.39,
+          "w": 270.31,
+          "h": 32,
+          "right": 758,
+          "bottom": 628.39
+        },
+        "switch": {
+          "x": 487.69,
+          "y": 601.39,
+          "w": 72,
+          "h": 22,
+          "right": 559.69,
+          "bottom": 623.39
+        },
+        "label": {
+          "x": 575.69,
+          "y": 603.69,
+          "w": 110.31,
+          "h": 17.39,
+          "right": 686,
+          "bottom": 621.08
+        },
+        "input": {
+          "value": "2",
+          "type": "number",
+          "min": "1",
+          "max": "32",
+          "ariaLabel": "最大并发数（1-32）",
+          "width": "64px",
+          "padding": "0px 6px",
+          "textAlign": "center",
+          "disabled": false
+        },
+        "meta": {
+          "x": 770,
+          "y": 602.39,
+          "w": 20,
+          "h": 20,
+          "right": 790,
+          "bottom": 622.39
+        },
+        "chevron": {
+          "x": 770,
+          "y": 602.39,
+          "w": 20,
+          "h": 20,
+          "right": 790,
+          "bottom": 622.39
+        },
+        "columns": "445.688px 270.312px 20px",
+        "columnGap": "12px",
+        "controlsPaddingEnd": "0px",
+        "gapInputToBoundary": 32,
+        "gapInputToChevron": 12,
+        "gapInfoToControls": 12,
+        "switchDisabled": false
+      }
+    },
+    "en360": {
+      "before": {
+        "summary": {
+          "x": 8,
+          "y": 493.13,
+          "w": 344,
+          "h": 88.23,
+          "right": 352,
+          "bottom": 581.36
+        },
+        "info": {
+          "x": 8,
+          "y": 493.13,
+          "w": 316,
+          "h": 40.23,
+          "right": 324,
+          "bottom": 533.36
+        },
+        "controls": {
+          "x": 8,
+          "y": 549.36,
+          "w": 344,
+          "h": 32,
+          "right": 352,
+          "bottom": 581.36
+        },
+        "switch": {
+          "x": 8,
+          "y": 554.36,
+          "w": 82.09,
+          "h": 22,
+          "right": 90.09,
+          "bottom": 576.36
+        },
+        "label": {
+          "x": 111.38,
+          "y": 556.66,
+          "w": 151.63,
+          "h": 17.39,
+          "right": 263,
+          "bottom": 574.05
+        },
+        "input": {
+          "value": "2",
+          "type": "number",
+          "min": "1",
+          "max": "32",
+          "ariaLabel": "Max concurrent requests (1-32)",
+          "width": "64px",
+          "padding": "0px 6px",
+          "textAlign": "center",
+          "disabled": false
+        },
+        "meta": {
+          "x": 332,
+          "y": 503.23,
+          "w": 20,
+          "h": 20,
+          "right": 352,
+          "bottom": 523.23
+        },
+        "chevron": {
+          "x": 332,
+          "y": 503.23,
+          "w": 20,
+          "h": 20,
+          "right": 352,
+          "bottom": 523.23
+        },
+        "columns": "316px 20px",
+        "columnGap": "8px",
+        "controlsPaddingEnd": "17px",
+        "gapInputToBoundary": 17,
+        "gapInputToChevron": -3,
+        "gapInfoToControls": -316,
+        "switchDisabled": false
+      },
+      "after": {
+        "summary": {
+          "x": 8,
+          "y": 493.13,
+          "w": 344,
+          "h": 88.23,
+          "right": 352,
+          "bottom": 581.36
+        },
+        "info": {
+          "x": 8,
+          "y": 493.13,
+          "w": 312,
+          "h": 40.23,
+          "right": 320,
+          "bottom": 533.36
+        },
+        "controls": {
+          "x": 8,
+          "y": 549.36,
+          "w": 344,
+          "h": 32,
+          "right": 352,
+          "bottom": 581.36
+        },
+        "switch": {
+          "x": 8,
+          "y": 554.36,
+          "w": 82.09,
+          "h": 22,
+          "right": 90.09,
+          "bottom": 576.36
+        },
+        "label": {
+          "x": 128.38,
+          "y": 556.66,
+          "w": 151.63,
+          "h": 17.39,
+          "right": 280,
+          "bottom": 574.05
+        },
+        "input": {
+          "value": "2",
+          "type": "number",
+          "min": "1",
+          "max": "32",
+          "ariaLabel": "Max concurrent requests (1-32)",
+          "width": "64px",
+          "padding": "0px 6px",
+          "textAlign": "center",
+          "disabled": false
+        },
+        "meta": {
+          "x": 332,
+          "y": 503.23,
+          "w": 20,
+          "h": 20,
+          "right": 352,
+          "bottom": 523.23
+        },
+        "chevron": {
+          "x": 332,
+          "y": 503.23,
+          "w": 20,
+          "h": 20,
+          "right": 352,
+          "bottom": 523.23
+        },
+        "columns": "312px 20px",
+        "columnGap": "12px",
+        "controlsPaddingEnd": "0px",
+        "gapInputToBoundary": 0,
+        "gapInputToChevron": -20,
+        "gapInfoToControls": -312,
+        "switchDisabled": false
+      }
+    },
+    "zh480": {
+      "before": {
+        "summary": {
+          "x": 8,
+          "y": 557.61,
+          "w": 464,
+          "h": 88.23,
+          "right": 472,
+          "bottom": 645.84
+        },
+        "info": {
+          "x": 8,
+          "y": 557.61,
+          "w": 436,
+          "h": 40.23,
+          "right": 444,
+          "bottom": 597.84
+        },
+        "controls": {
+          "x": 8,
+          "y": 613.84,
+          "w": 464,
+          "h": 32,
+          "right": 472,
+          "bottom": 645.84
+        },
+        "switch": {
+          "x": 8,
+          "y": 618.84,
+          "w": 72,
+          "h": 22,
+          "right": 80,
+          "bottom": 640.84
+        },
+        "label": {
+          "x": 232.69,
+          "y": 621.14,
+          "w": 110.31,
+          "h": 17.39,
+          "right": 343,
+          "bottom": 638.53
+        },
+        "input": {
+          "value": "2",
+          "type": "number",
+          "min": "1",
+          "max": "32",
+          "ariaLabel": "最大并发数（1-32）",
+          "width": "64px",
+          "padding": "0px 6px",
+          "textAlign": "center",
+          "disabled": false
+        },
+        "meta": {
+          "x": 452,
+          "y": 567.72,
+          "w": 20,
+          "h": 20,
+          "right": 472,
+          "bottom": 587.72
+        },
+        "chevron": {
+          "x": 452,
+          "y": 567.72,
+          "w": 20,
+          "h": 20,
+          "right": 472,
+          "bottom": 587.72
+        },
+        "columns": "436px 20px",
+        "columnGap": "8px",
+        "controlsPaddingEnd": "57px",
+        "gapInputToBoundary": 57,
+        "gapInputToChevron": 37,
+        "gapInfoToControls": -436,
+        "switchDisabled": false
+      },
+      "after": {
+        "summary": {
+          "x": 8,
+          "y": 557.61,
+          "w": 464,
+          "h": 88.23,
+          "right": 472,
+          "bottom": 645.84
+        },
+        "info": {
+          "x": 8,
+          "y": 557.61,
+          "w": 432,
+          "h": 40.23,
+          "right": 440,
+          "bottom": 597.84
+        },
+        "controls": {
+          "x": 8,
+          "y": 613.84,
+          "w": 464,
+          "h": 32,
+          "right": 472,
+          "bottom": 645.84
+        },
+        "switch": {
+          "x": 8,
+          "y": 618.84,
+          "w": 72,
+          "h": 22,
+          "right": 80,
+          "bottom": 640.84
+        },
+        "label": {
+          "x": 289.69,
+          "y": 621.14,
+          "w": 110.31,
+          "h": 17.39,
+          "right": 400,
+          "bottom": 638.53
+        },
+        "input": {
+          "value": "2",
+          "type": "number",
+          "min": "1",
+          "max": "32",
+          "ariaLabel": "最大并发数（1-32）",
+          "width": "64px",
+          "padding": "0px 6px",
+          "textAlign": "center",
+          "disabled": false
+        },
+        "meta": {
+          "x": 452,
+          "y": 567.72,
+          "w": 20,
+          "h": 20,
+          "right": 472,
+          "bottom": 587.72
+        },
+        "chevron": {
+          "x": 452,
+          "y": 567.72,
+          "w": 20,
+          "h": 20,
+          "right": 472,
+          "bottom": 587.72
+        },
+        "columns": "432px 20px",
+        "columnGap": "12px",
+        "controlsPaddingEnd": "0px",
+        "gapInputToBoundary": 0,
+        "gapInputToChevron": -20,
+        "gapInfoToControls": -432,
+        "switchDisabled": false
+      }
+    },
+    "en720": {
+      "before": {
+        "summary": {
+          "x": 8,
+          "y": 640.45,
+          "w": 704,
+          "h": 40.23,
+          "right": 712,
+          "bottom": 680.69
+        },
+        "info": {
+          "x": 8,
+          "y": 640.45,
+          "w": 317.28,
+          "h": 40.23,
+          "right": 325.28,
+          "bottom": 680.69
+        },
+        "controls": {
+          "x": 333.28,
+          "y": 644.56,
+          "w": 321.72,
+          "h": 32,
+          "right": 655,
+          "bottom": 676.56
+        },
+        "switch": {
+          "x": 333.28,
+          "y": 649.56,
+          "w": 82.09,
+          "h": 22,
+          "right": 415.38,
+          "bottom": 671.56
+        },
+        "label": {
+          "x": 431.38,
+          "y": 651.86,
+          "w": 151.63,
+          "h": 17.39,
+          "right": 583,
+          "bottom": 669.25
+        },
+        "input": {
+          "value": "2",
+          "type": "number",
+          "min": "1",
+          "max": "32",
+          "ariaLabel": "Max concurrent requests (1-32)",
+          "width": "64px",
+          "padding": "0px 6px",
+          "textAlign": "center",
+          "disabled": false
+        },
+        "meta": {
+          "x": 692,
+          "y": 650.56,
+          "w": 20,
+          "h": 20,
+          "right": 712,
+          "bottom": 670.56
+        },
+        "chevron": {
+          "x": 692,
+          "y": 650.56,
+          "w": 20,
+          "h": 20,
+          "right": 712,
+          "bottom": 670.56
+        },
+        "columns": "317.281px 321.719px 49px",
+        "columnGap": "8px",
+        "controlsPaddingEnd": "0px",
+        "gapInputToBoundary": 57,
+        "gapInputToChevron": 37,
+        "gapInfoToControls": 8,
+        "switchDisabled": false
+      },
+      "after": {
+        "summary": {
+          "x": 8,
+          "y": 640.45,
+          "w": 704,
+          "h": 40.23,
+          "right": 712,
+          "bottom": 680.69
+        },
+        "info": {
+          "x": 8,
+          "y": 640.45,
+          "w": 338.28,
+          "h": 40.23,
+          "right": 346.28,
+          "bottom": 680.69
+        },
+        "controls": {
+          "x": 358.28,
+          "y": 644.56,
+          "w": 321.72,
+          "h": 32,
+          "right": 680,
+          "bottom": 676.56
+        },
+        "switch": {
+          "x": 358.28,
+          "y": 649.56,
+          "w": 82.09,
+          "h": 22,
+          "right": 440.38,
+          "bottom": 671.56
+        },
+        "label": {
+          "x": 456.38,
+          "y": 651.86,
+          "w": 151.63,
+          "h": 17.39,
+          "right": 608,
+          "bottom": 669.25
+        },
+        "input": {
+          "value": "2",
+          "type": "number",
+          "min": "1",
+          "max": "32",
+          "ariaLabel": "Max concurrent requests (1-32)",
+          "width": "64px",
+          "padding": "0px 6px",
+          "textAlign": "center",
+          "disabled": false
+        },
+        "meta": {
+          "x": 692,
+          "y": 650.56,
+          "w": 20,
+          "h": 20,
+          "right": 712,
+          "bottom": 670.56
+        },
+        "chevron": {
+          "x": 692,
+          "y": 650.56,
+          "w": 20,
+          "h": 20,
+          "right": 712,
+          "bottom": 670.56
+        },
+        "columns": "338.281px 321.719px 20px",
+        "columnGap": "12px",
+        "controlsPaddingEnd": "0px",
+        "gapInputToBoundary": 32,
+        "gapInputToChevron": 12,
+        "gapInfoToControls": 12,
+        "switchDisabled": false
+      }
+    },
+    "save": {
+      "five": {
+        "value": "5",
+        "calls": [
+          5
+        ]
+      },
+      "clamp": {
+        "value": "32",
+        "calls": [
+          5,
+          32
+        ]
+      }
+    }
+  },
+  "hostList": {
+    "before": {
+      "list": {
+        "x": 74,
+        "y": 325.5,
+        "w": 672,
+        "h": 193,
+        "right": 746,
+        "bottom": 518.5
+      },
+      "row": {
+        "x": 74,
+        "y": 326.5,
+        "w": 662,
+        "h": 64,
+        "right": 736,
+        "bottom": 390.5
+      },
+      "name": {
+        "x": 78,
+        "y": 336.5,
+        "w": 194.95,
+        "h": 22,
+        "right": 272.95,
+        "bottom": 358.5
+      },
+      "status": {
+        "x": 664,
+        "y": 349,
+        "w": 52,
+        "h": 18,
+        "right": 716,
+        "bottom": 367
+      },
+      "statusDotColor": "color(srgb 0.102039 0.476078 0.248392)",
+      "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+      "padding": "10px 20px 10px 4px",
+      "listScrollbarGutter": "stable",
+      "listClientWidth": 662,
+      "listOffsetWidth": 672,
+      "scrollHeight": 192,
+      "clientHeight": 192,
+      "scrollTop": 0,
+      "leftGap": 4,
+      "rightGapRow": 20,
+      "rightGapList": 30,
+      "rowCount": 3
+    },
+    "after": {
+      "list": {
+        "x": 74,
+        "y": 325.5,
+        "w": 672,
+        "h": 193,
+        "right": 746,
+        "bottom": 518.5
+      },
+      "row": {
+        "x": 74,
+        "y": 326.5,
+        "w": 672,
+        "h": 64,
+        "right": 746,
+        "bottom": 390.5
+      },
+      "name": {
+        "x": 78,
+        "y": 336.5,
+        "w": 194.95,
+        "h": 22,
+        "right": 272.95,
+        "bottom": 358.5
+      },
+      "status": {
+        "x": 690,
+        "y": 349,
+        "w": 52,
+        "h": 18,
+        "right": 742,
+        "bottom": 367
+      },
+      "statusDotColor": "color(srgb 0.102039 0.476078 0.248392)",
+      "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+      "padding": "10px 4px",
+      "listScrollbarGutter": "auto",
+      "listClientWidth": 672,
+      "listOffsetWidth": 672,
+      "scrollHeight": 192,
+      "clientHeight": 192,
+      "scrollTop": 0,
+      "leftGap": 4,
+      "rightGapRow": 4,
+      "rightGapList": 4,
+      "rowCount": 3
+    },
+    "overflow": {
+      "beforeScroll": {
+        "list": {
+          "x": 74,
+          "y": 261.5,
+          "w": 672,
+          "h": 321,
+          "right": 746,
+          "bottom": 582.5
+        },
+        "row": {
+          "x": 74,
+          "y": 262.5,
+          "w": 672,
+          "h": 64,
+          "right": 746,
+          "bottom": 326.5
+        },
+        "name": {
+          "x": 78,
+          "y": 272.5,
+          "w": 194.95,
+          "h": 22,
+          "right": 272.95,
+          "bottom": 294.5
+        },
+        "status": {
+          "x": 690,
+          "y": 285,
+          "w": 52,
+          "h": 18,
+          "right": 742,
+          "bottom": 303
+        },
+        "statusDotColor": "color(srgb 0.102039 0.476078 0.248392)",
+        "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+        "padding": "10px 4px",
+        "listScrollbarGutter": "auto",
+        "listClientWidth": 672,
+        "listOffsetWidth": 672,
+        "scrollHeight": 512,
+        "clientHeight": 320,
+        "scrollTop": 0,
+        "leftGap": 4,
+        "rightGapRow": 4,
+        "rightGapList": 4,
+        "rowCount": 8
+      },
+      "afterScroll": {
+        "list": {
+          "x": 74,
+          "y": 261.5,
+          "w": 672,
+          "h": 321,
+          "right": 746,
+          "bottom": 582.5
+        },
+        "row": {
+          "x": 74,
+          "y": 70.5,
+          "w": 672,
+          "h": 64,
+          "right": 746,
+          "bottom": 134.5
+        },
+        "name": {
+          "x": 78,
+          "y": 80.5,
+          "w": 194.95,
+          "h": 22,
+          "right": 272.95,
+          "bottom": 102.5
+        },
+        "status": {
+          "x": 690,
+          "y": 93,
+          "w": 52,
+          "h": 18,
+          "right": 742,
+          "bottom": 111
+        },
+        "statusDotColor": "color(srgb 0.102039 0.476078 0.248392)",
+        "statusColor": "color(srgb 0.102039 0.476078 0.248392)",
+        "padding": "10px 4px",
+        "listScrollbarGutter": "auto",
+        "listClientWidth": 672,
+        "listOffsetWidth": 672,
+        "scrollHeight": 512,
+        "clientHeight": 320,
+        "scrollTop": 192,
+        "leftGap": 4,
+        "rightGapRow": 4,
+        "rightGapList": 4,
+        "rowCount": 8
+      },
+      "lastRow": {
+        "bottom": 582.5,
+        "listBottom": 582.5,
+        "visible": true
+      }
+    }
+  }
+}
