@@ -7,10 +7,10 @@
     "matchesTrackedBundle": true
   },
   "after": {
-    "commit": "6675b89aecd0d51d3196cdfe0237cef37476ebf4",
-    "short": "6675b89a",
-    "source": "rebased PR head built with pnpm --filter packages/plugin build",
-    "bundleSha256": "d7acafd0759b312bf141f70227a7d66a3aab041958135bfa20cc2ce71488e1e3",
+    "commit": "046d0d67c04b595c56da95bca2b9cb1eea7a9835",
+    "short": "046d0d67",
+    "source": "rebased final head built with pnpm --filter packages/plugin build",
+    "bundleSha256": "96612e2be826ff0db781f04e95e388bebf793cdd11044ca22afe4d8fcd66ba4b",
     "matchesTrackedBundle": true
   },
   "chrome": "159.0.8154.108",
@@ -48,22 +48,40 @@
   "checks": {
     "dshgoSettings": {
       "idle": {
-        "inlineWidth": 480,
-        "inlineLeft": 30,
-        "columnCenter": 270,
-        "buttonCenter": 270
+        "placement": "centered compact column",
+        "inline": {
+          "x": 170,
+          "w": 480,
+          "right": 650
+        },
+        "columnCenter": 410,
+        "buttonCenter": 410
       },
       "scanning": {
-        "inlineWidth": 480,
-        "inlineLeft": 30,
-        "qrLeft": 170,
-        "qrWidth": 200,
-        "actionsCenteredAt": 270
+        "placement": "centered compact column",
+        "inline": {
+          "x": 170,
+          "w": 480,
+          "right": 650
+        },
+        "qr": {
+          "x": 310,
+          "w": 200,
+          "right": 510
+        },
+        "actionsCenter": 410
       },
       "claimed": {
-        "inlineWidth": 480,
-        "inlineLeft": 30,
-        "countdownRight": 510,
+        "placement": "left compact column",
+        "inline": {
+          "x": 30,
+          "w": 480,
+          "right": 510
+        },
+        "pairTopOffset": 12,
+        "headingCenter": 270,
+        "instructionsAndCountdownGroupedAt": 270,
+        "countdownFont": "12px",
         "buttonWidths": [
           235,
           235
@@ -74,9 +92,16 @@
         ]
       },
       "approved": {
-        "inlineWidth": 480,
-        "inlineLeft": 30,
-        "countdownRight": 510,
+        "placement": "left compact column",
+        "inline": {
+          "x": 30,
+          "w": 480,
+          "right": 510
+        },
+        "pairTopOffset": 12,
+        "headingCenter": 270,
+        "instructionsAndCountdownGroupedAt": 270,
+        "countdownFont": "12px",
         "buttonWidths": [
           235,
           235
@@ -87,19 +112,35 @@
         ]
       },
       "narrow360English": {
-        "inlineWidth": 312,
-        "inlineLeft": 8,
-        "inlineRight": 320,
+        "identityInline": {
+          "x": 8,
+          "w": 312,
+          "right": 320
+        },
+        "scanningInline": {
+          "x": 24,
+          "w": 312,
+          "right": 336
+        },
         "docOverflow": 0
       },
       "workbench": {
-        "inlineWidth": 480,
-        "inlineLeft": 170,
-        "buttonWidths": [
-          235,
-          235
-        ],
-        "unchanged": true
+        "identity": {
+          "inlineX": 170,
+          "w": 480,
+          "right": 650,
+          "pairTopOffset": 12,
+          "headingGroupCenter": 410,
+          "countdownFont": "12px",
+          "buttonWidths": [
+            235,
+            235
+          ],
+          "buttonLefts": [
+            170,
+            415
+          ]
+        }
       }
     },
     "verification": {
@@ -111,12 +152,12 @@
       "chromeInteractions": "12/12 passed",
       "dshgoLayout": "passed",
       "fullPluginTests": {
-        "filesPassed": 128,
-        "filesFailed": 18,
-        "testsPassed": 1734,
-        "testsFailed": 93,
+        "filesPassed": 126,
+        "filesFailed": 20,
+        "testsPassed": 1730,
+        "testsFailed": 97,
         "skipped": 10,
-        "note": "Latest full plugin test run on the exact final pushed head 6675b89a."
+        "note": "Latest full plugin test run on the exact pushed final head 046d0d67."
       }
     }
   },
