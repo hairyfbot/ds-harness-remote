@@ -7,11 +7,13 @@
     "matchesTrackedBundle": true
   },
   "after": {
-    "commit": "323ae34906e0367c12541c0244c606861f5f13fb",
-    "short": "323ae349",
-    "source": "final rebased head built with pnpm --filter packages/plugin build",
-    "bundleSha256": "86b7d9a2f55b742231e64c38729eb383b35dd228d6298760dc502753b7fffb9b",
-    "matchesTrackedBundle": true
+    "commit": "55b4198e19b3567085f129f57cbab72eddfef96d",
+    "short": "55b4198e",
+    "source": "admin-pushed bot commit with tree built from final source",
+    "bundleSha256": "48d46b506633468b4b6608942ab190960ccb2464f08e92f26a6f8075de3926b9",
+    "bundleGitBlob": "e510f014fbcd470dab1b3886ca6ed8e721090e8f",
+    "treeSha": "3f757ba24814fc7fbd3911e3a9bf8a2a26acc4c2",
+    "matchesLocalTree": true
   },
   "chrome": "159.0.8154.108",
   "boards": 28,
@@ -233,13 +235,76 @@
       "chromeInteractions": "12/12 passed",
       "dshgoLayout": "passed",
       "fullPluginTests": {
-        "filesPassed": 125,
-        "filesFailed": 21,
-        "testsPassed": 1727,
-        "testsFailed": 100,
+        "filesPassed": 128,
+        "filesFailed": 18,
+        "testsPassed": 1736,
+        "testsFailed": 91,
         "skipped": 10,
-        "note": "Latest full plugin test run on exact final pushed head 323ae349."
+        "note": "Latest full plugin test run on the exact final tree."
       }
+    },
+    "nonIdentityPairingAlignment": {
+      "settingsAndWorkbench": {
+        "settings": {
+          "beforeRegression": {
+            "pairTextAlign": "start",
+            "instructionTextAlign": "start",
+            "errorTextAlign": "start"
+          },
+          "after": {
+            "pairTextAlign": "center",
+            "instructionTextAlign": "center",
+            "errorTextAlign": "center",
+            "wrappedHintLineCenterOffsetsPx": [
+              [
+                -0.01,
+                -0.01
+              ],
+              [
+                -0.01,
+                0
+              ]
+            ],
+            "wrappedErrorLineCenterOffsetsPx": [
+              -0.01,
+              0,
+              -0.01,
+              0
+            ],
+            "docOverflow": 0
+          }
+        },
+        "workbench": {
+          "beforeRegression": {
+            "pairTextAlign": "start",
+            "instructionTextAlign": "start",
+            "errorTextAlign": "start"
+          },
+          "after": {
+            "pairTextAlign": "center",
+            "instructionTextAlign": "center",
+            "errorTextAlign": "center",
+            "wrappedHintLineCenterOffsetsPx": [
+              [
+                -0.01,
+                -0.01
+              ],
+              [
+                0,
+                -0.01
+              ]
+            ],
+            "wrappedErrorLineCenterOffsetsPx": [
+              -0.01,
+              0,
+              -0.01,
+              -0.01
+            ],
+            "docOverflow": 0
+          }
+        }
+      },
+      "viewport": "360x900 English, long wrapped hints and error"
     }
   },
   "notTested": [
