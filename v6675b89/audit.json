@@ -111,12 +111,12 @@
       "chromeInteractions": "12/12 passed",
       "dshgoLayout": "passed",
       "fullPluginTests": {
-        "filesPassed": 127,
-        "filesFailed": 19,
-        "testsPassed": 1733,
-        "testsFailed": 94,
+        "filesPassed": 128,
+        "filesFailed": 18,
+        "testsPassed": 1734,
+        "testsFailed": 93,
         "skipped": 10,
-        "note": "Executed on rebased source with identical JS; final commit changes 3 CSS lines and generated bundle."
+        "note": "Latest full plugin test run on the exact final pushed head 6675b89a."
       }
     }
   },
