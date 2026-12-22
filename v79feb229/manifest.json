@@ -1,8 +1,8 @@
 {
   "before": "6824dfd1",
-  "after": "55b4198e",
+  "after": "79feb229",
   "beforeCommit": "6824dfd150424836baed18084ff431b996478987",
-  "afterCommit": "55b4198e19b3567085f129f57cbab72eddfef96d",
+  "afterCommit": "79feb229768c1b1a284bccb9683046f12a4d0380",
   "chrome": "159.0.8154.108",
   "images": [
     "01-workbench-host-list.png",
@@ -32,6 +32,7 @@
     "25-settings-dshgo-idle.png",
     "26-settings-dshgo-scanning.png",
     "27-workbench-login-loading.png",
-    "28-workbench-qr-failed.png"
+    "28-workbench-qr-failed.png",
+    "29-workbench-empty-state.png"
   ]
 }

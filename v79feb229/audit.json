@@ -7,16 +7,16 @@
     "matchesTrackedBundle": true
   },
   "after": {
-    "commit": "55b4198e19b3567085f129f57cbab72eddfef96d",
-    "short": "55b4198e",
-    "source": "admin-pushed bot commit with tree built from final source",
-    "bundleSha256": "48d46b506633468b4b6608942ab190960ccb2464f08e92f26a6f8075de3926b9",
-    "bundleGitBlob": "e510f014fbcd470dab1b3886ca6ed8e721090e8f",
-    "treeSha": "3f757ba24814fc7fbd3911e3a9bf8a2a26acc4c2",
-    "matchesLocalTree": true
+    "commit": "79feb229768c1b1a284bccb9683046f12a4d0380",
+    "short": "79feb229",
+    "source": "final PR head built with pnpm --filter packages/plugin build",
+    "bundleSha256": "41f604fac8fb2aa8fac54349e04bb805f222e2f2fea9829e9d4fd8c404df75d8",
+    "bundleGitBlob": "fb217adf772a9aa31b7899bc5e3c8700aa949d6e",
+    "treeSha": "011e7ce961d2bf1d189ce63506f1999d86d0f9a8",
+    "matchesTrackedBundle": true
   },
   "chrome": "159.0.8154.108",
-  "boards": 28,
+  "boards": 29,
   "images": [
     "01-workbench-host-list.png",
     "02-workbench-empty-menu.png",
@@ -45,7 +45,8 @@
     "25-settings-dshgo-idle.png",
     "26-settings-dshgo-scanning.png",
     "27-workbench-login-loading.png",
-    "28-workbench-qr-failed.png"
+    "28-workbench-qr-failed.png",
+    "29-workbench-empty-state.png"
   ],
   "checks": {
     "dshgoSettings": {
@@ -235,12 +236,12 @@
       "chromeInteractions": "12/12 passed",
       "dshgoLayout": "passed",
       "fullPluginTests": {
-        "filesPassed": 128,
-        "filesFailed": 18,
-        "testsPassed": 1736,
-        "testsFailed": 91,
+        "filesPassed": 125,
+        "filesFailed": 21,
+        "testsPassed": 1730,
+        "testsFailed": 97,
         "skipped": 10,
-        "note": "Latest full plugin test run on the exact final tree."
+        "note": "Latest full plugin test run on exact final head 79feb229."
       }
     },
     "nonIdentityPairingAlignment": {
@@ -305,6 +306,97 @@
         }
       },
       "viewport": "360x900 English, long wrapped hints and error"
+    },
+    "eveningFeedback": {
+      "hostList": {
+        "beforeRowBorders": [
+          "1px",
+          "1px",
+          "1px"
+        ],
+        "afterRowBorders": [
+          "1px",
+          "1px",
+          "0px"
+        ],
+        "footerBorderTop": "1px",
+        "footerGapPx": 16,
+        "rowHeights": [
+          64,
+          64,
+          63
+        ]
+      },
+      "emptyState": {
+        "beforePageHeight": 235,
+        "afterPageHeight": 370,
+        "listHeight": 180,
+        "listCenter": "410,408",
+        "textCenter": "410,408.5",
+        "textAlign": "center",
+        "menuOpenPanel": {
+          "x": 406,
+          "y": 318,
+          "w": 340,
+          "h": 224,
+          "top": 318,
+          "bottom": 542,
+          "right": 746,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "textAlign": "start",
+          "padding": "12px 14px 4px"
+        },
+        "narrowEnglishPageHeight": 414,
+        "narrowEnglishListHeight": 180,
+        "narrowEnglishPanel": {
+          "x": 8,
+          "y": 360,
+          "w": 340,
+          "h": 224,
+          "top": 360,
+          "bottom": 584,
+          "right": 348,
+          "display": "block",
+          "alignItems": "normal",
+          "justifyContent": "normal",
+          "textAlign": "start",
+          "padding": "12px 14px 4px"
+        }
+      },
+      "providerFailure": {
+        "workbench": {
+          "beforeDirection": "row",
+          "afterDirection": "column",
+          "gap": "10px",
+          "textAboveButton": true,
+          "centers": [
+            410,
+            410,
+            410
+          ],
+          "callsAfterRetry": 2
+        },
+        "settings": {
+          "beforeDirection": "row",
+          "afterDirection": "column",
+          "gap": "10px",
+          "textAboveButton": true,
+          "centers": [
+            410,
+            410,
+            409.99
+          ],
+          "callsAfterRetry": 2
+        }
+      },
+      "manyHostsScroll": {
+        "scrollTop": 191,
+        "bottom": 582.5,
+        "listBottom": 582.5,
+        "visible": true
+      }
     }
   },
   "notTested": [
