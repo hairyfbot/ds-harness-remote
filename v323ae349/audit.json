@@ -1,0 +1,251 @@
+{
+  "before": {
+    "commit": "6824dfd150424836baed18084ff431b996478987",
+    "short": "6824dfd1",
+    "source": "origin/main built with pnpm --filter packages/plugin build",
+    "bundleSha256": "e1eb3ac6ae7e251214dbc298e74b57ef8757c5434c33f250163cea800ad47db8",
+    "matchesTrackedBundle": true
+  },
+  "after": {
+    "commit": "323ae34906e0367c12541c0244c606861f5f13fb",
+    "short": "323ae349",
+    "source": "final rebased head built with pnpm --filter packages/plugin build",
+    "bundleSha256": "86b7d9a2f55b742231e64c38729eb383b35dd228d6298760dc502753b7fffb9b",
+    "matchesTrackedBundle": true
+  },
+  "chrome": "159.0.8154.108",
+  "boards": 28,
+  "images": [
+    "01-workbench-host-list.png",
+    "02-workbench-empty-menu.png",
+    "03-workbench-login-qr.png",
+    "04-workbench-qr-to-password.png",
+    "05-workbench-password-only.png",
+    "06-workbench-2fa.png",
+    "07-workbench-narrow-domain.png",
+    "08-workbench-providers-failed.png",
+    "09-workbench-pairing-claimed.png",
+    "10-workbench-pairing-approved.png",
+    "11-settings-login-qr.png",
+    "12-settings-qr-to-password.png",
+    "13-settings-password-only.png",
+    "14-settings-2fa.png",
+    "15-settings-narrow-domain.png",
+    "16-settings-providers-failed.png",
+    "17-settings-qr-refresh-failed.png",
+    "18-settings-pairing-claimed.png",
+    "19-settings-pairing-approved.png",
+    "20-workbench-zero-connected.png",
+    "21-workbench-busy-refresh.png",
+    "22-workbench-label-toggle.png",
+    "23-settings-model-sharing-en360.png",
+    "24-settings-model-sharing-zh820.png",
+    "25-settings-dshgo-idle.png",
+    "26-settings-dshgo-scanning.png",
+    "27-workbench-login-loading.png",
+    "28-workbench-qr-failed.png"
+  ],
+  "checks": {
+    "dshgoSettings": {
+      "idle": {
+        "inline": {
+          "x": 170,
+          "w": 480,
+          "right": 650
+        },
+        "placement": "centered compact column",
+        "buttonCenteredAt": 410
+      },
+      "scanning": {
+        "inline": {
+          "x": 170,
+          "w": 480,
+          "right": 650
+        },
+        "qr": {
+          "x": 310,
+          "w": 200,
+          "right": 510
+        },
+        "actionsCenteredAt": 410
+      },
+      "claimed": {
+        "inline": {
+          "x": 170,
+          "w": 480,
+          "right": 650
+        },
+        "inlineHeight": 313,
+        "pairHeight": 194,
+        "pairTopOffset": 12,
+        "headingDirection": "column",
+        "headingCenter": 410,
+        "title": {
+          "fontSize": 15,
+          "fontWeight": 600
+        },
+        "countdown": {
+          "fontSize": 12,
+          "belowTitle": true,
+          "center": 410
+        },
+        "identity": {
+          "display": "flex",
+          "height": 22,
+          "background": "transparent",
+          "center": 410
+        },
+        "input": {
+          "placeholder": "手机显示的 8 位验证码",
+          "placeholderFontSize": 13,
+          "ariaLabel": "手机显示的 8 位验证码",
+          "labelText": ""
+        },
+        "buttons": [
+          {
+            "x": 170,
+            "w": 235
+          },
+          {
+            "x": 415,
+            "w": 235
+          }
+        ]
+      },
+      "approved": {
+        "inline": {
+          "x": 170,
+          "w": 480,
+          "right": 650
+        },
+        "inlineHeight": 235,
+        "pairHeight": 116,
+        "pairTopOffset": 12,
+        "headingDirection": "column",
+        "headingCenter": 410,
+        "title": {
+          "fontSize": 15,
+          "fontWeight": 600
+        },
+        "countdown": {
+          "fontSize": 12,
+          "belowTitle": true,
+          "center": 410
+        },
+        "identity": {
+          "display": "flex",
+          "height": 22,
+          "background": "transparent",
+          "center": 410
+        },
+        "buttons": [
+          {
+            "x": 170,
+            "w": 235
+          },
+          {
+            "x": 415,
+            "w": 235
+          }
+        ]
+      },
+      "narrow360English": {
+        "identityInline": {
+          "x": 24,
+          "w": 312,
+          "right": 336
+        },
+        "scanningInline": {
+          "x": 24,
+          "w": 312,
+          "right": 336
+        },
+        "docOverflow": 0
+      },
+      "workbench": {
+        "claimed": {
+          "inlineX": 170,
+          "w": 480,
+          "right": 650,
+          "modalHeight": 471,
+          "pairTopOffset": 12,
+          "headingDirection": "column",
+          "headingCenter": 410,
+          "countdown": {
+            "fontSize": 12,
+            "belowTitle": true,
+            "center": 410
+          },
+          "identity": {
+            "display": "flex",
+            "height": 22,
+            "background": "transparent"
+          },
+          "inputPlaceholder": "手机显示的 8 位验证码",
+          "buttons": [
+            {
+              "x": 170,
+              "w": 235
+            },
+            {
+              "x": 415,
+              "w": 235
+            }
+          ]
+        },
+        "approved": {
+          "inlineX": 170,
+          "w": 480,
+          "right": 650,
+          "modalHeight": 393,
+          "pairTopOffset": 12,
+          "headingDirection": "column",
+          "headingCenter": 410,
+          "countdown": {
+            "fontSize": 12,
+            "belowTitle": true,
+            "center": 410
+          },
+          "identity": {
+            "display": "flex",
+            "height": 22,
+            "background": "transparent"
+          },
+          "buttons": [
+            {
+              "x": 170,
+              "w": 235
+            },
+            {
+              "x": 415,
+              "w": 235
+            }
+          ]
+        }
+      }
+    },
+    "verification": {
+      "buildAndCheck": "passed",
+      "oxlint": "0 errors, 58 existing warnings",
+      "verifyDshPlugin": "passed",
+      "repositoryContracts": "passed",
+      "settingsInlineSignin": "24/24 passed",
+      "chromeInteractions": "12/12 passed",
+      "dshgoLayout": "passed",
+      "fullPluginTests": {
+        "filesPassed": 125,
+        "filesFailed": 21,
+        "testsPassed": 1727,
+        "testsFailed": 100,
+        "skipped": 10,
+        "note": "Latest full plugin test run on exact final pushed head 323ae349."
+      }
+    }
+  },
+  "notTested": [
+    "native Electron/Tauri",
+    "macOS",
+    "real OAuth",
+    "real phone QR scan"
+  ]
+}
